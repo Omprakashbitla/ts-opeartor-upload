@@ -4521,7 +4521,7 @@ function BookingDetailsPage_ng_container_3_ng_container_1_ng_template_20_Templat
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", t_r71.is_e_phone_booking && t_r71.ticket_status != "Cancelled");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", t_r71.ticket_status != "Cancelled");
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", t_r71.ticket_status != "Cancelled" && t_r71.ticket_status != "Pending");
   }
 }
 function BookingDetailsPage_ng_container_3_ng_container_1_ion_footer_22_button_1_Template(rf, ctx) {
@@ -4621,7 +4621,7 @@ function BookingDetailsPage_ng_container_3_ng_container_1_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st == "Pending");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", ctx_r1.ticketDetails && v_r68.st != "Pending");
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", ctx_r1.ticketDetails);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st && v_r68.st != "Cancelled");
   }

@@ -3128,6 +3128,8 @@ html{font-family:var(--ion-font-family)}@supports(-webkit-touch-callout: none){h
 }
 [data-theme=seabirdThemeNew] .sb-pax-sheet {
   width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
   padding: 20px var(--sb-gutter) calc(20px + var(--ion-safe-area-bottom, 0px));
   box-sizing: border-box;
   background: var(--sb-surface);
@@ -3145,6 +3147,14 @@ html{font-family:var(--ion-font-family)}@supports(-webkit-touch-callout: none){h
   object-fit: contain;
   display: block;
   margin: 0 auto;
+}
+[data-theme=seabirdThemeNew] .sb-pax-sheet .sb-pax-card__head {
+  position: sticky;
+  top: -20px;
+  margin: -20px calc(-1 * var(--sb-gutter)) 16px;
+  padding: 20px var(--sb-gutter) 12px;
+  background: var(--sb-surface);
+  z-index: 1;
 }
 [data-theme=seabirdThemeNew] .sb-pax-sheet__close {
   border: 0;

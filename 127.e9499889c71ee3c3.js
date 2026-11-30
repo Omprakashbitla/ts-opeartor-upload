@@ -486,9 +486,9 @@ function ResetPasswordPage_ng_container_2_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵproperty"]("name", ctx_r1.showConfirmPassword ? "eye-off-outline" : "eye-outline");
   }
 }
-function ResetPasswordPage_ng_container_3_p_10_Template(rf, ctx) {
+function ResetPasswordPage_ng_container_3_p_11_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](0, "p", 61);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](0, "p", 63);
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
   }
@@ -502,75 +502,80 @@ function ResetPasswordPage_ng_container_3_Template(rf, ctx) {
   if (rf & 1) {
     const _r5 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵgetCurrentView"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementContainerStart"](0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](1, "ion-header", 42)(2, "ion-toolbar", 43)(3, "ion-buttons", 21);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelement"](4, "ion-back-button", 44);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](1, "ion-header", 42)(2, "ion-toolbar", 43)(3, "div", 44)(4, "button", 45);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("click", function ResetPasswordPage_ng_container_3_Template_button_click_4_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r5);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.navCtrl.back());
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelement"](5, "img", 46);
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](5, "h1", 45);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](6, "Change Password");
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]()()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](7, "ion-content", 46)(8, "div", 47)(9, "form", 48);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("ngSubmit", function ResetPasswordPage_ng_container_3_Template_form_ngSubmit_9_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](6, "h1", 47);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](7, "Change Password");
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]()()()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](8, "ion-content", 48)(9, "div", 49)(10, "form", 50);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("ngSubmit", function ResetPasswordPage_ng_container_3_Template_form_ngSubmit_10_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r5);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.changePassword());
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtemplate"](10, ResetPasswordPage_ng_container_3_p_10_Template, 2, 1, "p", 49);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](11, "div", 50)(12, "span", 51);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](13, "Old password");
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtemplate"](11, ResetPasswordPage_ng_container_3_p_11_Template, 2, 1, "p", 51);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](12, "div", 52)(13, "span", 53);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](14, "Old password");
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](14, "div", 52)(15, "ion-input", 53);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("keypress", function ResetPasswordPage_ng_container_3_Template_ion_input_keypress_15_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](15, "div", 54)(16, "ion-input", 55);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("keypress", function ResetPasswordPage_ng_container_3_Template_ion_input_keypress_16_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r5);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.onInputChange());
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](16, "button", 54);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("click", function ResetPasswordPage_ng_container_3_Template_button_click_16_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](17, "button", 56);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("click", function ResetPasswordPage_ng_container_3_Template_button_click_17_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r5);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.togglePassword("old"));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelement"](17, "ion-icon", 55);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelement"](18, "ion-icon", 57);
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]()()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](18, "div", 56)(19, "span", 51);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](20, "Password");
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](19, "div", 58)(20, "span", 53);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](21, "Password");
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](21, "div", 52)(22, "ion-input", 57);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("keypress", function ResetPasswordPage_ng_container_3_Template_ion_input_keypress_22_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](22, "div", 54)(23, "ion-input", 59);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("keypress", function ResetPasswordPage_ng_container_3_Template_ion_input_keypress_23_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r5);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.onInputChange());
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](23, "button", 54);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("click", function ResetPasswordPage_ng_container_3_Template_button_click_23_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](24, "button", 56);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("click", function ResetPasswordPage_ng_container_3_Template_button_click_24_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r5);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.togglePassword("new"));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelement"](24, "ion-icon", 55);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelement"](25, "ion-icon", 57);
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]()()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](25, "div", 58)(26, "span", 51);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](27, "Confirm password");
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](26, "div", 60)(27, "span", 53);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](28, "Confirm password");
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](28, "div", 52)(29, "ion-input", 59);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("keypress", function ResetPasswordPage_ng_container_3_Template_ion_input_keypress_29_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](29, "div", 54)(30, "ion-input", 61);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("keypress", function ResetPasswordPage_ng_container_3_Template_ion_input_keypress_30_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r5);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.onInputChange());
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](30, "button", 54);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("click", function ResetPasswordPage_ng_container_3_Template_button_click_30_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](31, "button", 56);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("click", function ResetPasswordPage_ng_container_3_Template_button_click_31_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r5);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.togglePassword("confirm"));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelement"](31, "ion-icon", 55);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelement"](32, "ion-icon", 57);
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]()()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](32, "button", 60);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](33, "Change Password");
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](33, "button", 62);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](34, "Change Password");
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]()()()();
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementContainerEnd"]();
   }
@@ -578,7 +583,7 @@ function ResetPasswordPage_ng_container_3_Template(rf, ctx) {
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵproperty"]("ngStyle", ctx_r1.isIos ? _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵpureFunction0"](13, _c0) : _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵpureFunction0"](14, _c1));
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵadvance"](8);
+    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵadvance"](9);
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵproperty"]("ngClass", ctx_r1.errors ? "errors" : "")("formGroup", ctx_r1.changeForm);
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵproperty"]("ngIf", ctx_r1.showChangeError);
@@ -637,6 +642,7 @@ class ResetPasswordPage {
     this.validations();
     this.appData.newTheme = this.util.getNewTheme();
     this.logo = this.commonStorage.localGet("metaData").mobileLoginPageLogo ? this.commonStorage.localGet("metaData").mobileLoginPageLogo : this.commonStorage.getItem("metaData").headerLogo;
+    this.metaData = this.commonStorage.getItem('metaData');
   }
   ngOnInit() {
     var _this$metaData;
@@ -964,10 +970,10 @@ _ResetPasswordPage.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_3
   standalone: false,
   decls: 4,
   vars: 4,
-  consts: [[4, "ngIf"], [3, "ngStyle"], ["title", "Change Password", "subtitle", "", "showsubTxt", "true", "showsubtitle", "false"], ["padding", "", 1, "theme1", 2, "--background", "white"], ["class", "change-error ", 4, "ngIf"], [1, "themeone-change-form"], ["novalidate", "", 3, "ngSubmit", "ngClass", "formGroup"], [1, "change-old_password"], ["label", "Old Password", "labelPlacement", "floating", "formControlName", "old_password", 1, "txt-lbl", 3, "keypress", "type"], [1, "icondiv1", 3, "click"], [1, "iconeye12", 3, "name"], [1, "change-password"], ["label", "Password", "labelPlacement", "floating", "formControlName", "password", 1, "txt-lbl", 3, "keypress", "type"], [1, "change-password_confirmation"], ["label", "Confirm Password", "labelPlacement", "floating", "formControlName", "password_confirmation", 1, "txt-lbl", 3, "keypress", "type"], ["padding", ""], ["mode", "md", "type", "submit", "expand", "block", 3, "ngClass"], [1, "change-error"], ["class", "my-animation", 4, "ngIf"], [1, "my-animation"], ["mode", "md", 1, "h50"], ["slot", "start"], [1, "head"], [1, "change-form"], ["slot", "end", 3, "click", "name"], ["mode", "md", "type", "submit", "expand", "block", 1, "login-btn"], [2, "box-shadow", "none", 3, "ngStyle"], ["slot", "start", 2, "position", "absolute"], [2, "display", "flex", "align-items", "center", "justify-content", "center", "height", "100%"], ["alt", "Logo", 1, "shyamoli-logo", 3, "src"], [1, "syamolitheme"], ["div", "", 1, "syamoli-center"], [2, "font-family", "'Glory-Bold', sans-serif", "font-size", "24px", "font-weight", "bold", "color", "var(--syamoli-text-primary)", "margin-bottom", "20px", "text-align", "center"], ["novalidate", "", 2, "width", "100%", "padding", "0px 12px", 3, "ngSubmit", "ngClass", "formGroup"], ["lines", "none", 1, "syamoli-input"], ["src", "./assets/icon/shyamoli-password.svg", "slot", "start", 2, "height", "24px", "width", "24px"], ["placeholder", "Enter your current password", "formControlName", "old_password", 3, "keypress", "type"], ["slot", "end", 2, "height", "20px", "width", "20px", 3, "click", "name"], [1, "syamoli-section-title"], ["placeholder", "Enter new password", "formControlName", "password", 3, "keypress", "type"], ["placeholder", "Confirm new password", "formControlName", "password_confirmation", 3, "keypress", "type"], ["mode", "md", "type", "submit", "expand", "block", 1, "login-btn", "shyamoli-button", 2, "font-size", "18px"], [1, "sb-page-header", 3, "ngStyle"], [1, "sb-toolbar", "sb-auth-toolbar"], ["text", "", "icon", "./assets/seabird-new/back-arrow-navy.svg", 1, "sb-auth-back"], [1, "sb-auth-title"], [1, "sb-auth"], [1, "sb-auth__body"], ["novalidate", "", 1, "sb-pax-card", "sb-auth__card", 3, "ngSubmit", "ngClass", "formGroup"], ["class", "sb-auth__error", "role", "alert", 4, "ngIf"], [1, "sb-pfield", "change-old_password"], [1, "sb-pfield__label"], [1, "sb-pfield__row"], ["placeholder", "Enter old password", "formControlName", "old_password", "aria-label", "Old password", 1, "sb-pfield__input", 3, "keypress", "type"], ["type", "button", 1, "sb-auth__icon", 3, "click"], ["aria-hidden", "true", 3, "name"], [1, "sb-pfield", "change-password"], ["placeholder", "Enter new password", "formControlName", "password", "aria-label", "Password", 1, "sb-pfield__input", 3, "keypress", "type"], [1, "sb-pfield", "change-password_confirmation"], ["placeholder", "Re-enter new password", "formControlName", "password_confirmation", "aria-label", "Confirm password", 1, "sb-pfield__input", 3, "keypress", "type"], ["type", "submit", 1, "sb-btn-solid", "sb-auth__btn"], ["role", "alert", 1, "sb-auth__error"]],
+  consts: [[4, "ngIf"], [3, "ngStyle"], ["title", "Change Password", "subtitle", "", "showsubTxt", "true", "showsubtitle", "false"], ["padding", "", 1, "theme1", 2, "--background", "white"], ["class", "change-error ", 4, "ngIf"], [1, "themeone-change-form"], ["novalidate", "", 3, "ngSubmit", "ngClass", "formGroup"], [1, "change-old_password"], ["label", "Old Password", "labelPlacement", "floating", "formControlName", "old_password", 1, "txt-lbl", 3, "keypress", "type"], [1, "icondiv1", 3, "click"], [1, "iconeye12", 3, "name"], [1, "change-password"], ["label", "Password", "labelPlacement", "floating", "formControlName", "password", 1, "txt-lbl", 3, "keypress", "type"], [1, "change-password_confirmation"], ["label", "Confirm Password", "labelPlacement", "floating", "formControlName", "password_confirmation", 1, "txt-lbl", 3, "keypress", "type"], ["padding", ""], ["mode", "md", "type", "submit", "expand", "block", 3, "ngClass"], [1, "change-error"], ["class", "my-animation", 4, "ngIf"], [1, "my-animation"], ["mode", "md", 1, "h50"], ["slot", "start"], [1, "head"], [1, "change-form"], ["slot", "end", 3, "click", "name"], ["mode", "md", "type", "submit", "expand", "block", 1, "login-btn"], [2, "box-shadow", "none", 3, "ngStyle"], ["slot", "start", 2, "position", "absolute"], [2, "display", "flex", "align-items", "center", "justify-content", "center", "height", "100%"], ["alt", "Logo", 1, "shyamoli-logo", 3, "src"], [1, "syamolitheme"], ["div", "", 1, "syamoli-center"], [2, "font-family", "'Glory-Bold', sans-serif", "font-size", "24px", "font-weight", "bold", "color", "var(--syamoli-text-primary)", "margin-bottom", "20px", "text-align", "center"], ["novalidate", "", 2, "width", "100%", "padding", "0px 12px", 3, "ngSubmit", "ngClass", "formGroup"], ["lines", "none", 1, "syamoli-input"], ["src", "./assets/icon/shyamoli-password.svg", "slot", "start", 2, "height", "24px", "width", "24px"], ["placeholder", "Enter your current password", "formControlName", "old_password", 3, "keypress", "type"], ["slot", "end", 2, "height", "20px", "width", "20px", 3, "click", "name"], [1, "syamoli-section-title"], ["placeholder", "Enter new password", "formControlName", "password", 3, "keypress", "type"], ["placeholder", "Confirm new password", "formControlName", "password_confirmation", 3, "keypress", "type"], ["mode", "md", "type", "submit", "expand", "block", 1, "login-btn", "shyamoli-button", 2, "font-size", "18px"], [1, "sb-page-header", 3, "ngStyle"], [1, "sb-toolbar", "sb-toolbar--50"], [1, "sb-offers-appbar"], ["type", "button", "aria-label", "Back", 1, "sb-icon-btn", 3, "click"], ["src", "./assets/seabird-new/back-arrow-navy.svg", "alt", "", "width", "20", "height", "20"], [1, "sb-trips-title", "sb-info-title"], [1, "sb-auth"], [1, "sb-auth__body"], ["novalidate", "", 1, "sb-pax-card", "sb-auth__card", 3, "ngSubmit", "ngClass", "formGroup"], ["class", "sb-auth__error", "role", "alert", 4, "ngIf"], [1, "sb-pfield", "change-old_password"], [1, "sb-pfield__label"], [1, "sb-pfield__row"], ["placeholder", "Enter old password", "formControlName", "old_password", "aria-label", "Old password", 1, "sb-pfield__input", 3, "keypress", "type"], ["type", "button", 1, "sb-auth__icon", 3, "click"], ["aria-hidden", "true", 3, "name"], [1, "sb-pfield", "change-password"], ["placeholder", "Enter new password", "formControlName", "password", "aria-label", "Password", 1, "sb-pfield__input", 3, "keypress", "type"], [1, "sb-pfield", "change-password_confirmation"], ["placeholder", "Re-enter new password", "formControlName", "password_confirmation", "aria-label", "Confirm password", 1, "sb-pfield__input", 3, "keypress", "type"], ["type", "submit", 1, "sb-btn-solid", "sb-auth__btn"], ["role", "alert", 1, "sb-auth__error"]],
   template: function ResetPasswordPage_Template(rf, ctx) {
     if (rf & 1) {
-      _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtemplate"](0, ResetPasswordPage_ng_container_0_Template, 22, 13, "ng-container", 0)(1, ResetPasswordPage_ng_container_1_Template, 23, 12, "ng-container", 0)(2, ResetPasswordPage_ng_container_2_Template, 30, 13, "ng-container", 0)(3, ResetPasswordPage_ng_container_3_Template, 34, 15, "ng-container", 0);
+      _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtemplate"](0, ResetPasswordPage_ng_container_0_Template, 22, 13, "ng-container", 0)(1, ResetPasswordPage_ng_container_1_Template, 23, 12, "ng-container", 0)(2, ResetPasswordPage_ng_container_2_Template, 30, 13, "ng-container", 0)(3, ResetPasswordPage_ng_container_3_Template, 35, 15, "ng-container", 0);
     }
     if (rf & 2) {
       _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵproperty"]("ngIf", ctx.metaData.msiteFolder == "cbustheme" || ctx.metaData.msiteFolder == "networktheme");

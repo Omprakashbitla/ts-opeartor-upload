@@ -5486,7 +5486,7 @@ class HomePage {
       this.util.showToast('Select Origin and Destination cities');
     } else if (!this.searchData.originCity && !this.recentOrigin) {
       this.util.showToast('Select Origin City');
-    } else if (!this.searchData.destCity && !this.recentDesti) {
+    } else if (!this.searchData.destCity) {
       this.util.showToast('Select Destination City');
     }
   }
