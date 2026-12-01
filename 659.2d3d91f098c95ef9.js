@@ -9537,27 +9537,27 @@ function SeatLayoutPage_ng_container_3_div_16_Template(rf, ctx) {
 function SeatLayoutPage_ng_container_3_ng_container_17_div_1_Template(rf, ctx) {
   if (rf & 1) {
     const _r43 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 165)(1, "button", 166);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 166)(1, "button", 167);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_3_ng_container_17_div_1_Template_button_click_1_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r43);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](3);
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"](ctx_r1.selectBoardingStage());
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](2, "span", 167);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](2, "span", 168);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](4, "img", 168);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](4, "img", 169);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](5, "button", 166);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](5, "button", 167);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_3_ng_container_17_div_1_Template_button_click_5_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r43);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](3);
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"](ctx_r1.selectDropingStage());
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](6, "span", 167);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](6, "span", 168);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](7);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](8, "img", 168);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](8, "img", 169);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
@@ -9571,7 +9571,7 @@ function SeatLayoutPage_ng_container_3_ng_container_17_div_1_Template(rf, ctx) {
 function SeatLayoutPage_ng_container_3_ng_container_17_div_2_button_3_Template(rf, ctx) {
   if (rf & 1) {
     const _r45 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "button", 170);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "button", 171);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_3_ng_container_17_div_2_button_3_Template_button_click_0_listener() {
       const prices_r46 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r45).$implicit;
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](4);
@@ -9591,7 +9591,7 @@ function SeatLayoutPage_ng_container_3_ng_container_17_div_2_button_3_Template(r
 function SeatLayoutPage_ng_container_3_ng_container_17_div_2_Template(rf, ctx) {
   if (rf & 1) {
     const _r44 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 169)(1, "button", 170);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 170)(1, "button", 171);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_3_ng_container_17_div_2_Template_button_click_1_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r44);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](3);
@@ -9599,7 +9599,7 @@ function SeatLayoutPage_ng_container_3_ng_container_17_div_2_Template(rf, ctx) {
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](2, "All");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](3, SeatLayoutPage_ng_container_3_ng_container_17_div_2_button_3_Template, 2, 4, "button", 171);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](3, SeatLayoutPage_ng_container_3_ng_container_17_div_2_button_3_Template, 2, 4, "button", 172);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -9613,7 +9613,7 @@ function SeatLayoutPage_ng_container_3_ng_container_17_div_2_Template(rf, ctx) {
 }
 function SeatLayoutPage_ng_container_3_ng_container_17_div_3_ion_skeleton_text_1_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](0, "ion-skeleton-text", 174);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](0, "ion-skeleton-text", 175);
   }
   if (rf & 2) {
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵproperty"]("animated", true);
@@ -9621,8 +9621,8 @@ function SeatLayoutPage_ng_container_3_ng_container_17_div_3_ion_skeleton_text_1
 }
 function SeatLayoutPage_ng_container_3_ng_container_17_div_3_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 172);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](1, SeatLayoutPage_ng_container_3_ng_container_17_div_3_ion_skeleton_text_1_Template, 1, 1, "ion-skeleton-text", 173);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 173);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](1, SeatLayoutPage_ng_container_3_ng_container_17_div_3_ion_skeleton_text_1_Template, 1, 1, "ion-skeleton-text", 174);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -9630,19 +9630,19 @@ function SeatLayoutPage_ng_container_3_ng_container_17_div_3_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵproperty"]("ngForOf", _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵpureFunction0"](1, _c7));
   }
 }
-function SeatLayoutPage_ng_container_3_ng_container_17_div_21_Template(rf, ctx) {
+function SeatLayoutPage_ng_container_3_ng_container_17_div_25_Template(rf, ctx) {
   if (rf & 1) {
     const _r47 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 175)(1, "button", 176);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_3_ng_container_17_div_21_Template_button_click_1_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 176)(1, "button", 177);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_3_ng_container_17_div_25_Template_button_click_1_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r47);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](3);
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"](ctx_r1.goToSlide("mySlider", 0, "lower"));
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](2, "Lower deck");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "button", 176);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_3_ng_container_17_div_21_Template_button_click_3_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "button", 177);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_3_ng_container_17_div_25_Template_button_click_3_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r47);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](3);
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"](ctx_r1.goToSlide("mySlider", 1, "upper"));
@@ -9682,8 +9682,13 @@ function SeatLayoutPage_ng_container_3_ng_container_17_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](18, "span", 163);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](19, "span", 160);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](20, "Women only");
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](21, "span", 158);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](22, "span", 164);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](23, "span", 160);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](24, "Men only");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](21, SeatLayoutPage_ng_container_3_ng_container_17_div_21_Template, 5, 6, "div", 164);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](25, SeatLayoutPage_ng_container_3_ng_container_17_div_25_Template, 5, 6, "div", 165);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementContainerEnd"]();
   }
   if (rf & 2) {
@@ -9696,14 +9701,14 @@ function SeatLayoutPage_ng_container_3_ng_container_17_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵproperty"]("ngIf", ctx_r1.sbSeatsState === "loading" && ctx_r1.sbSeatsSkeleton);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵclassProp"]("sb-is-hidden", ctx_r1.sbSeatsState === "error" && ctx_r1.sbSeatsSkeleton);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵadvance"](17);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵadvance"](21);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵproperty"]("ngIf", ctx_r1.upperAvalibility && !(ctx_r1.metaData == null ? null : ctx_r1.metaData.show_coach_layout_in_single_view));
   }
 }
 function SeatLayoutPage_ng_container_3_div_18_div_1_div_1_div_4_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 186);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](1, "ion-skeleton-text", 187)(2, "ion-skeleton-text", 187);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 187);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](1, "ion-skeleton-text", 188)(2, "ion-skeleton-text", 188);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -9715,10 +9720,10 @@ function SeatLayoutPage_ng_container_3_div_18_div_1_div_1_div_4_Template(rf, ctx
 }
 function SeatLayoutPage_ng_container_3_div_18_div_1_div_1_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 182)(1, "span", 183);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](2, "ion-skeleton-text", 184)(3, "ion-skeleton-text", 184);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](4, SeatLayoutPage_ng_container_3_div_18_div_1_div_1_div_4_Template, 3, 2, "div", 185);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](5, "ion-skeleton-text", 184)(6, "ion-skeleton-text", 184);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 183)(1, "span", 184);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](2, "ion-skeleton-text", 185)(3, "ion-skeleton-text", 185);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](4, SeatLayoutPage_ng_container_3_div_18_div_1_div_1_div_4_Template, 3, 2, "div", 186);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](5, "ion-skeleton-text", 185)(6, "ion-skeleton-text", 185);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
@@ -9736,8 +9741,8 @@ function SeatLayoutPage_ng_container_3_div_18_div_1_div_1_Template(rf, ctx) {
 }
 function SeatLayoutPage_ng_container_3_div_18_div_1_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 180);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](1, SeatLayoutPage_ng_container_3_div_18_div_1_div_1_Template, 7, 6, "div", 181);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 181);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](1, SeatLayoutPage_ng_container_3_div_18_div_1_div_1_Template, 7, 6, "div", 182);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -9768,8 +9773,8 @@ function SeatLayoutPage_ng_container_3_div_18_app_grid_coach_using_table_2_Templ
 }
 function SeatLayoutPage_ng_container_3_div_18_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 177);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](1, SeatLayoutPage_ng_container_3_div_18_div_1_Template, 2, 2, "div", 178)(2, SeatLayoutPage_ng_container_3_div_18_app_grid_coach_using_table_2_Template, 1, 10, "app-grid-coach-using-table", 179);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 178);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](1, SeatLayoutPage_ng_container_3_div_18_div_1_Template, 2, 2, "div", 179)(2, SeatLayoutPage_ng_container_3_div_18_app_grid_coach_using_table_2_Template, 1, 10, "app-grid-coach-using-table", 180);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -9783,7 +9788,7 @@ function SeatLayoutPage_ng_container_3_div_18_Template(rf, ctx) {
 }
 function SeatLayoutPage_ng_container_3_ion_footer_19_span_4_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "span", 193);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "span", 194);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵpipe"](2, "number");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
@@ -9797,12 +9802,12 @@ function SeatLayoutPage_ng_container_3_ion_footer_19_span_4_Template(rf, ctx) {
 function SeatLayoutPage_ng_container_3_ion_footer_19_Template(rf, ctx) {
   if (rf & 1) {
     const _r49 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-footer", 188)(1, "div", 189)(2, "span", 190);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-footer", 189)(1, "div", 190)(2, "span", 191);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](4, SeatLayoutPage_ng_container_3_ion_footer_19_span_4_Template, 3, 5, "span", 191);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](4, SeatLayoutPage_ng_container_3_ion_footer_19_span_4_Template, 3, 5, "span", 192);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](5, "button", 192);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](5, "button", 193);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_3_ion_footer_19_Template_button_click_5_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r49);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
@@ -9822,7 +9827,7 @@ function SeatLayoutPage_ng_container_3_ion_footer_19_Template(rf, ctx) {
 function SeatLayoutPage_ng_container_3_div_20_Template(rf, ctx) {
   if (rf & 1) {
     const _r50 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 194);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 195);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_3_div_20_Template_div_click_0_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r50);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
@@ -9834,7 +9839,7 @@ function SeatLayoutPage_ng_container_3_div_20_Template(rf, ctx) {
 function SeatLayoutPage_ng_container_3_ion_bottom_drawer_21_Template(rf, ctx) {
   if (rf & 1) {
     const _r51 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-bottom-drawer", 195);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-bottom-drawer", 196);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtwoWayListener"]("stateChange", function SeatLayoutPage_ng_container_3_ion_bottom_drawer_21_Template_ion_bottom_drawer_stateChange_0_listener($event) {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r51);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
@@ -9876,7 +9881,7 @@ function SeatLayoutPage_ng_container_3_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()()()();
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](12, SeatLayoutPage_ng_container_3_div_12_Template, 5, 2, "div", 7);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](13, "ion-content", 141);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](14, SeatLayoutPage_ng_container_3_p_14_Template, 2, 1, "p", 142)(15, SeatLayoutPage_ng_container_3_p_15_Template, 2, 1, "p", 143)(16, SeatLayoutPage_ng_container_3_div_16_Template, 4, 0, "div", 144)(17, SeatLayoutPage_ng_container_3_ng_container_17_Template, 22, 6, "ng-container", 0)(18, SeatLayoutPage_ng_container_3_div_18_Template, 3, 4, "div", 145);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](14, SeatLayoutPage_ng_container_3_p_14_Template, 2, 1, "p", 142)(15, SeatLayoutPage_ng_container_3_p_15_Template, 2, 1, "p", 143)(16, SeatLayoutPage_ng_container_3_div_16_Template, 4, 0, "div", 144)(17, SeatLayoutPage_ng_container_3_ng_container_17_Template, 26, 6, "ng-container", 0)(18, SeatLayoutPage_ng_container_3_div_18_Template, 3, 4, "div", 145);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](19, SeatLayoutPage_ng_container_3_ion_footer_19_Template, 7, 4, "ion-footer", 146)(20, SeatLayoutPage_ng_container_3_div_20_Template, 1, 0, "div", 147)(21, SeatLayoutPage_ng_container_3_ion_bottom_drawer_21_Template, 1, 6, "ion-bottom-drawer", 148);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementContainerEnd"]();
@@ -9909,9 +9914,9 @@ function SeatLayoutPage_ng_container_3_Template(rf, ctx) {
 }
 function SeatLayoutPage_ng_container_4_div_5_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 204);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 205);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](2, "ion-icon", 205);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](2, "ion-icon", 206);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
   }
@@ -9937,9 +9942,9 @@ function SeatLayoutPage_ng_container_4_div_6_span_4_Template(rf, ctx) {
 }
 function SeatLayoutPage_ng_container_4_div_6_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 206);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 207);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](2, "img", 207);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](2, "img", 208);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](4, SeatLayoutPage_ng_container_4_div_6_span_4_Template, 2, 1, "span", 0);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
@@ -10041,14 +10046,14 @@ function SeatLayoutPage_ng_container_4_div_9_Template(rf, ctx) {
 function SeatLayoutPage_ng_container_4_ion_row_10_Template(rf, ctx) {
   if (rf & 1) {
     const _r54 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-row", 96)(1, "div", 97)(2, "ion-segment", 208);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-row", 96)(1, "div", 97)(2, "ion-segment", 209);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtwoWayListener"]("ngModelChange", function SeatLayoutPage_ng_container_4_ion_row_10_Template_ion_segment_ngModelChange_2_listener($event) {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r54);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtwoWayBindingSet"](ctx_r1.berthType, $event) || (ctx_r1.berthType = $event);
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"]($event);
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "ion-segment-button", 209);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "ion-segment-button", 210);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_4_ion_row_10_Template_ion_segment_button_click_3_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r54);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
@@ -10056,7 +10061,7 @@ function SeatLayoutPage_ng_container_4_ion_row_10_Template(rf, ctx) {
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](4);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](5, "ion-segment-button", 210);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](5, "ion-segment-button", 211);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_4_ion_row_10_Template_ion_segment_button_click_5_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r54);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
@@ -10077,10 +10082,10 @@ function SeatLayoutPage_ng_container_4_ion_row_10_Template(rf, ctx) {
 }
 function SeatLayoutPage_ng_container_4_div_11_ion_col_5_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-col", 216)(1, "div", 217);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](2, "img", 218);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-col", 217)(1, "div", 218);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelement"](2, "img", 219);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "div", 219);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "div", 220);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](4);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
   }
@@ -10096,10 +10101,10 @@ function SeatLayoutPage_ng_container_4_div_11_ion_col_5_Template(rf, ctx) {
 }
 function SeatLayoutPage_ng_container_4_div_11_ion_col_6_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-col", 220)(1, "div", 217);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-col", 221)(1, "div", 218);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](2, "X");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "div", 219);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "div", 220);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](4, "Blocked seat for social distancing");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
   }
@@ -10110,11 +10115,11 @@ function SeatLayoutPage_ng_container_4_div_11_ion_col_6_Template(rf, ctx) {
 }
 function SeatLayoutPage_ng_container_4_div_11_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 211)(1, "div", 212);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 212)(1, "div", 213);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](2, "Select your seat");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "div", 213)(4, "ion-row");
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](5, SeatLayoutPage_ng_container_4_div_11_ion_col_5_Template, 5, 6, "ion-col", 214)(6, SeatLayoutPage_ng_container_4_div_11_ion_col_6_Template, 5, 2, "ion-col", 215);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "div", 214)(4, "ion-row");
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](5, SeatLayoutPage_ng_container_4_div_11_ion_col_5_Template, 5, 6, "ion-col", 215)(6, SeatLayoutPage_ng_container_4_div_11_ion_col_6_Template, 5, 2, "ion-col", 216);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
@@ -10169,7 +10174,7 @@ function SeatLayoutPage_ng_container_4_ion_row_12_Template(rf, ctx) {
 }
 function SeatLayoutPage_ng_container_4_div_14_div_6_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 231);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 232);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
   }
@@ -10180,7 +10185,7 @@ function SeatLayoutPage_ng_container_4_div_14_div_6_Template(rf, ctx) {
 }
 function SeatLayoutPage_ng_container_4_div_14_div_7_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 231);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 232);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
   }
@@ -10192,18 +10197,18 @@ function SeatLayoutPage_ng_container_4_div_14_div_7_Template(rf, ctx) {
 function SeatLayoutPage_ng_container_4_div_14_Template(rf, ctx) {
   if (rf & 1) {
     const _r59 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 221)(1, "div", 222)(2, "div", 223);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 222)(1, "div", 223)(2, "div", 224);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](3, "Departure");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](4, "ion-row")(5, "ion-col", 224);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](6, SeatLayoutPage_ng_container_4_div_14_div_6_Template, 2, 1, "div", 225)(7, SeatLayoutPage_ng_container_4_div_14_div_7_Template, 2, 1, "div", 225);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](8, "span", 226);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](4, "ion-row")(5, "ion-col", 225);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](6, SeatLayoutPage_ng_container_4_div_14_div_6_Template, 2, 1, "div", 226)(7, SeatLayoutPage_ng_container_4_div_14_div_7_Template, 2, 1, "div", 226);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](8, "span", 227);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](9);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](10, "ion-col", 227)(11, "div", 228);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](10, "ion-col", 228)(11, "div", 229);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](12);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](13, "span", 226);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](13, "span", 227);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](14);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵpipe"](15, "number");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()()();
@@ -10213,10 +10218,10 @@ function SeatLayoutPage_ng_container_4_div_14_Template(rf, ctx) {
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"](ctx_r1.goToPassengerDetails());
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](17, "ion-button", 229);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](17, "ion-button", 230);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](18, "Reserve Seat");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](19, "div", 230);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](19, "div", 231);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](20, " * Taxes will be calculated during payment ");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()()();
   }
@@ -10239,25 +10244,25 @@ function SeatLayoutPage_ng_container_4_Template(rf, ctx) {
   if (rf & 1) {
     const _r52 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementContainerStart"](0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](1, "ion-header", 196)(2, "ion-toolbar", 78)(3, "ion-buttons", 79)(4, "ion-back-button", 4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](1, "ion-header", 197)(2, "ion-toolbar", 78)(3, "ion-buttons", 79)(4, "ion-back-button", 4);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_4_Template_ion_back_button_click_4_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r52);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"](ctx_r1.goBack());
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](5, SeatLayoutPage_ng_container_4_div_5_Template, 4, 2, "div", 197)(6, SeatLayoutPage_ng_container_4_div_6_Template, 5, 6, "div", 198);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](5, SeatLayoutPage_ng_container_4_div_5_Template, 4, 2, "div", 198)(6, SeatLayoutPage_ng_container_4_div_6_Template, 5, 6, "div", 199);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](7, "ion-content", 199);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](8, SeatLayoutPage_ng_container_4_div_8_Template, 2, 1, "div", 9)(9, SeatLayoutPage_ng_container_4_div_9_Template, 11, 4, "div", 10)(10, SeatLayoutPage_ng_container_4_ion_row_10_Template, 7, 3, "ion-row", 82)(11, SeatLayoutPage_ng_container_4_div_11_Template, 7, 2, "div", 200)(12, SeatLayoutPage_ng_container_4_ion_row_12_Template, 4, 2, "ion-row", 82);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](13, "app-grid-coach-using-table", 201);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](7, "ion-content", 200);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](8, SeatLayoutPage_ng_container_4_div_8_Template, 2, 1, "div", 9)(9, SeatLayoutPage_ng_container_4_div_9_Template, 11, 4, "div", 10)(10, SeatLayoutPage_ng_container_4_ion_row_10_Template, 7, 3, "ion-row", 82)(11, SeatLayoutPage_ng_container_4_div_11_Template, 7, 2, "div", 201)(12, SeatLayoutPage_ng_container_4_ion_row_12_Template, 4, 2, "ion-row", 82);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](13, "app-grid-coach-using-table", 202);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("seatClicked", function SeatLayoutPage_ng_container_4_Template_app_grid_coach_using_table_seatClicked_13_listener($event) {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r52);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"](ctx_r1.onSeatSelected($event));
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](14, SeatLayoutPage_ng_container_4_div_14_Template, 21, 10, "div", 202);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](14, SeatLayoutPage_ng_container_4_div_14_Template, 21, 10, "div", 203);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](15, "ion-bottom-drawer", 76);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtwoWayListener"]("stateChange", function SeatLayoutPage_ng_container_4_Template_ion_bottom_drawer_stateChange_15_listener($event) {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r52);
@@ -10265,7 +10270,7 @@ function SeatLayoutPage_ng_container_4_Template(rf, ctx) {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtwoWayBindingSet"](ctx_r1.drawerState, $event) || (ctx_r1.drawerState = $event);
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"]($event);
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](16, "div", 203);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](16, "div", 204);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](17, " Bottom Drawer Content\n");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementContainerEnd"]();
@@ -10299,14 +10304,14 @@ function SeatLayoutPage_ng_container_4_Template(rf, ctx) {
 function SeatLayoutPage_ng_container_5_ion_row_7_Template(rf, ctx) {
   if (rf & 1) {
     const _r61 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-row", 240)(1, "div", 16)(2, "ion-segment", 241);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-row", 241)(1, "div", 16)(2, "ion-segment", 242);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtwoWayListener"]("ngModelChange", function SeatLayoutPage_ng_container_5_ion_row_7_Template_ion_segment_ngModelChange_2_listener($event) {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r61);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtwoWayBindingSet"](ctx_r1.berthType, $event) || (ctx_r1.berthType = $event);
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"]($event);
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "ion-segment-button", 242);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](3, "ion-segment-button", 243);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_5_ion_row_7_Template_ion_segment_button_click_3_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r61);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
@@ -10315,7 +10320,7 @@ function SeatLayoutPage_ng_container_5_ion_row_7_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](4, "ion-label", 19);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](5);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](6, "ion-segment-button", 243);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](6, "ion-segment-button", 244);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_5_ion_row_7_Template_ion_segment_button_click_6_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r61);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
@@ -10418,7 +10423,7 @@ function SeatLayoutPage_ng_container_5_ion_row_10_ng_container_4_Template(rf, ct
   if (rf & 1) {
     const _r65 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementContainerStart"](0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](1, "div", 246);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](1, "div", 247);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_5_ion_row_10_ng_container_4_Template_div_click_1_listener() {
       const prices_r66 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r65).$implicit;
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](3);
@@ -10441,7 +10446,7 @@ function SeatLayoutPage_ng_container_5_ion_row_10_ng_container_4_Template(rf, ct
 function SeatLayoutPage_ng_container_5_ion_row_10_Template(rf, ctx) {
   if (rf & 1) {
     const _r64 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-row", 244)(1, "div", 40)(2, "div", 245);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "ion-row", 245)(1, "div", 40)(2, "div", 246);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_5_ion_row_10_Template_div_click_2_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r64);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
@@ -10548,7 +10553,7 @@ function SeatLayoutPage_ng_container_5_ng_container_14_Template(rf, ctx) {
   if (rf & 1) {
     const _r69 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementContainerStart"](0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](1, "div", 247)(2, "app-grid-coach-using-table", 248);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](1, "div", 248)(2, "app-grid-coach-using-table", 249);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("seatClicked", function SeatLayoutPage_ng_container_5_ng_container_14_Template_app_grid_coach_using_table_seatClicked_2_listener($event) {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r69);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
@@ -10594,7 +10599,7 @@ function SeatLayoutPage_ng_container_5_div_15_span_7_Template(rf, ctx) {
 function SeatLayoutPage_ng_container_5_div_15_Template(rf, ctx) {
   if (rf & 1) {
     const _r70 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 249)(1, "ion-row", 250)(2, "ion-col", 251)(3, "div", 57)(4, "ion-label", 73);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](0, "div", 250)(1, "ion-row", 251)(2, "ion-col", 252)(3, "div", 57)(4, "ion-label", 73);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](5);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](6, SeatLayoutPage_ng_container_5_div_15_span_6_Template, 2, 4, "span", 59)(7, SeatLayoutPage_ng_container_5_div_15_span_7_Template, 2, 1, "span", 59);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
@@ -10608,16 +10613,16 @@ function SeatLayoutPage_ng_container_5_div_15_Template(rf, ctx) {
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"](ctx_r1.callFarebreakup());
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](13, "span", 252);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](13, "span", 253);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](14, "View Breakup");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](15, "ion-col", 253);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](15, "ion-col", 254);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_5_div_15_Template_ion_col_click_15_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r70);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"](2);
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"](ctx_r1.goToPassengerDetails());
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](16, "ion-button", 254);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](16, "ion-button", 255);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](17, "Continue");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()()()();
   }
@@ -10638,23 +10643,23 @@ function SeatLayoutPage_ng_container_5_Template(rf, ctx) {
   if (rf & 1) {
     const _r60 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵgetCurrentView"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementContainerStart"](0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](1, "ion-header", 232)(2, "div", 233)(3, "ion-buttons", 3)(4, "ion-back-button", 234);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](1, "ion-header", 233)(2, "div", 234)(3, "ion-buttons", 3)(4, "ion-back-button", 235);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function SeatLayoutPage_ng_container_5_Template_ion_back_button_click_4_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r60);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵnextContext"]();
       return _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵresetView"](ctx_r1.goBack());
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](5, "div", 235);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](5, "div", 236);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtext"](6, "Select Seat");
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](7, SeatLayoutPage_ng_container_5_ion_row_7_Template, 9, 3, "ion-row", 236);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](7, SeatLayoutPage_ng_container_5_ion_row_7_Template, 9, 3, "ion-row", 237);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](8, SeatLayoutPage_ng_container_5_ion_row_8_Template, 3, 1, "ion-row", 0)(9, SeatLayoutPage_ng_container_5_div_9_Template, 7, 2, "div", 7)(10, SeatLayoutPage_ng_container_5_ion_row_10_Template, 5, 2, "ion-row", 237);
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](11, "ion-content", 238);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](8, SeatLayoutPage_ng_container_5_ion_row_8_Template, 3, 1, "ion-row", 0)(9, SeatLayoutPage_ng_container_5_div_9_Template, 7, 2, "div", 7)(10, SeatLayoutPage_ng_container_5_ion_row_10_Template, 5, 2, "ion-row", 238);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](11, "ion-content", 239);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](12, SeatLayoutPage_ng_container_5_div_12_Template, 2, 1, "div", 9)(13, SeatLayoutPage_ng_container_5_div_13_Template, 11, 4, "div", 10)(14, SeatLayoutPage_ng_container_5_ng_container_14_Template, 3, 8, "ng-container", 0);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](15, SeatLayoutPage_ng_container_5_div_15_Template, 18, 10, "div", 239);
+    _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](15, SeatLayoutPage_ng_container_5_div_15_Template, 18, 10, "div", 240);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementStart"](16, "ion-bottom-drawer", 76);
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtwoWayListener"]("stateChange", function SeatLayoutPage_ng_container_5_Template_ion_bottom_drawer_stateChange_16_listener($event) {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵrestoreView"](_r60);
@@ -12940,7 +12945,7 @@ _SeatLayoutPage.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_9__[
   standalone: false,
   decls: 6,
   vars: 6,
-  consts: [[4, "ngIf"], [3, "ngStyle"], ["mode", "md", 1, "themeone-seat-layout-header", 2, "display", "flex", "height", "50px"], ["slot", "start", 2, "position", "absolute", "height", "50px", "padding-left", "5px"], [2, "color", "var(--textFieldPlaceholderColor)", 3, "click"], [2, "margin", "auto", 3, "ngClass"], ["class", "", "style", "padding: 10px 0px 0px 0px;", 4, "ngIf"], ["class", "whole center", 3, "click", 4, "ngIf"], [2, "--background", "white"], ["class", "center err-msg", 4, "ngIf"], ["style", "margin-right:15px", 4, "ngIf"], ["style", "justify-content: left;margin-bottom: 10px;overflow-x: auto;white-space: nowrap; scrollbar-width: none;-ms-overflow-style: none;", "class", "center-hr", 4, "ngIf"], ["ion-button", "", "class", "themeone-bottom theme1", 3, "ngClass", 4, "ngIf"], ["ion-button", "", "class", "themeone-bottom_2 theme1", 3, "ngClass", 4, "ngIf"], [3, "hidden", "disableDrag", "state", "minimumHeight", "dockedHeight", "shouldBounce", "distanceTop", "stateChange", 4, "ngIf"], [1, "", 2, "padding", "10px 0px 0px 0px"], [1, "themeone-seat-segment"], ["mode", "md", 2, "border-bottom", "1px solid #a9a9aa", 3, "ngModelChange", "ngModel", "ngClass"], ["mode", "md", "value", "lower", 3, "click", "ngClass"], [1, "theme-1-segmentLabel"], ["mode", "md", "value", "upper", 3, "click", "ngClass"], ["text-wrap", "", 2, "background-color", "#E4E4E4", "color", "#4A4A4A", "padding", "5px 10px", "border-radius", "5px", "text-align", "center", "margin", "15px", "font-size", "12px", "width", "100%"], [1, "whole", "center", 3, "click"], [1, "legend-box", "center"], ["size", "4", "class", "center", 4, "ngFor", "ngForOf"], ["size", "12", "class", "center", 4, "ngIf"], [1, "bg-close", 2, "display", "none"], ["name", "close-outline", 1, "legend-close", 3, "click"], ["size", "4", 1, "center"], [1, "themeone-legend-seat", "center", 3, "ngStyle"], [1, "themeone-legend-txt"], ["size", "12", 1, "center"], ["class", "themeone-legend-txt", 4, "ngIf"], [1, "center", "err-msg"], [2, "margin-right", "15px"], [1, "ion-activatable", "ripple-parent", 3, "click"], ["ion-button", "", "class", "txt-main", 4, "ngIf"], ["name", "chevron-down-outline", "item-end", ""], ["ion-button", "", 1, "txt-main"], [1, "center-hr", 2, "justify-content", "left", "margin-bottom", "10px", "overflow-x", "auto", "white-space", "nowrap", "scrollbar-width", "none", "-ms-overflow-style", "none"], [1, "hide-scrollbar", 2, "display", "flex", "flex-wrap", "nowrap", "overflow-x", "auto", "width", "100%", "white-space", "nowrap", "scrollbar-width", "none", "-ms-overflow-style", "none"], ["style", "margin-left: 40px; min-width: 60px;", "class", "themeone-btn-price-filter center-hr", 3, "ngClass", "click", 4, "ngIf"], ["style", "margin-left: 40px;color: #000000; min-width: 60px;", "class", "themeone-btn-price-filter_2 center-hr", 3, "ngClass", "click", 4, "ngIf"], [4, "ngFor", "ngForOf"], [1, "themeone-btn-price-filter", "center-hr", 2, "margin-left", "40px", "min-width", "60px", 3, "click", "ngClass"], [1, "themeone-btn-price-filter_2", "center-hr", 2, "margin-left", "40px", "color", "#000000", "min-width", "60px", 3, "click", "ngClass"], ["class", "themeone-btn-price-filter center-hr", 3, "ngClass", "ngStyle", "click", 4, "ngIf"], ["class", "themeone-btn-price-filter_2 center-hr", 3, "ngClass", "ngStyle", "click", 4, "ngIf"], [1, "themeone-btn-price-filter", "center-hr", 3, "click", "ngClass", "ngStyle"], [1, "themeone-btn-price-filter_2", "center-hr", 3, "click", "ngClass", "ngStyle"], [3, "showSeatIcon", "currentBerthType", "selectedPosition", "selectedFilterPrice", "upperAvalibility", "seatData", "seatClicked", "legendClicked", 4, "ngIf"], [3, "seatClicked", "legendClicked", "showSeatIcon", "currentBerthType", "selectedPosition", "selectedFilterPrice", "upperAvalibility", "seatData"], [3, "showSeatIcon", "upperAvalibility", "seatData", "selectedFilterPrice", "selectedPosition", "currentBerthType", "seatClicked", "legendClicked", 4, "ngIf"], [3, "seatClicked", "legendClicked", "showSeatIcon", "upperAvalibility", "seatData", "selectedFilterPrice", "selectedPosition", "currentBerthType"], ["ion-button", "", 1, "themeone-bottom", "theme1", 3, "ngClass"], [2, "width", "100%", "padding", "10px 20px 20px 20px"], ["size", "5"], [1, "themeone-seats"], [1, "themeone-seat-lbl", 2, "color", "var(--placeholderColor)", "font-weight", "normal"], ["class", "themeone-seat-val", 4, "ngIf"], ["style", "color: var(--placeholderColor); font-weight: normal;", "class", "themeone-seat-val", 4, "ngIf"], ["class", "themeone-totalvalue", 4, "ngIf"], [3, "click"], [1, "themeone-viewbreakup"], ["size", "7", 1, "center-hr", 2, "justify-content", "end", 3, "click"], [1, "themeone-select-pickup-btn", 2, "border-radius", "5px", "--background", "var(--iconsAndButtonsColor)", "height", "38px", "width", "auto", "font-size", "14px", "font-weight", "600", "--padding-start", "10px", "--padding-end", "10px"], [1, "themeone-seat-val"], [1, "themeone-seat-val", 2, "color", "var(--placeholderColor)", "font-weight", "normal"], [1, "themeone-totalvalue"], [1, "discounted-fare-original"], [1, "discounted-fare-value", "themeone-totalvalue"], ["ion-button", "", 1, "themeone-bottom_2", "theme1", 3, "ngClass"], ["size", "6"], [1, "themeone-seat-lbl"], ["size", "6", 1, "center-hr", 3, "click"], [2, "border-radius", "5px", "--background", "var(--iconsAndButtonsColor)", "--background-activated", "var(--iconsAndButtonsColor)", "font-size", "12px", "font-weight", "600", "color", "var(--primaryText)"], [3, "stateChange", "hidden", "disableDrag", "state", "minimumHeight", "dockedHeight", "shouldBounce", "distanceTop"], [1, "drawer-content"], ["mode", "md", 1, "bg-cl", "tlbr-center"], ["slot", "start"], ["class", "hd-ln-1", 4, "ngIf"], [1, "hd-ln-2"], ["class", "center-hr", 4, "ngIf"], ["style", "margin-bottom: 10px;", "class", "center-hr", 4, "ngIf"], ["ion-button", "", 1, "bottom", "seat-select-footer", 3, "ngClass"], [1, "seats", "center-hr", 2, "margin-left", "10px", "justify-content", "start !important"], [1, "seat-lbl"], [1, "seat-val"], [1, "fare-vl"], [1, "price"], [1, "default-theme-viewBreakup", 3, "click"], [1, "pay1", "center", 2, "height", "54px", 3, "click"], [1, "hd-ln-1"], [1, "legend-seat", "center", 3, "ngStyle"], [1, "legend-txt"], ["class", "legend-txt", 4, "ngIf"], [1, "center-hr"], [1, "seg-btn"], ["mode", "md", 1, "tabs", 3, "ngModelChange", "ngModel"], ["mode", "md", "value", "lower", 1, "center", 2, "height", "30px", "padding-bottom", "0px !important", 3, "click"], ["mode", "md", "value", "upper", 1, "center", 2, "height", "30px", "padding-bottom", "0px !important", 3, "click"], [1, "center-hr", 2, "margin-bottom", "10px"], [1, "btn-price-filter", "center-hr", 3, "click", "ngClass"], ["class", "btn-price-filter center-hr", 3, "ngClass", "click", 4, "ngFor", "ngForOf"], ["mode", "md", 1, "bg-cl"], [2, "font-weight", "bold"], ["style", "color:var(--placeholderColor) !important; font-size: 13px;", 4, "ngIf"], [2, "--background", "#F1F7FA"], [2, "background", "#F1F7FA"], ["style", "margin:4px 8px 4px 8px;", 4, "ngIf"], ["class", "seabirdPayContainer", 4, "ngIf"], [2, "color", "var(--placeholderColor) !important", "font-size", "13px"], [1, "seaBird_card_1"], ["class", "center-hr", "style", "row-gap: 7px;", 4, "ngIf"], [1, "center-hr", 2, "row-gap", "7px"], [1, "seabird-btn-price-filter", "center-hr", 2, "font-weight", "bold", 3, "click", "ngClass"], ["class", "seabird-btn-price-filter center-hr", "style", "font-weight: bold;", 3, "ngClass", "click", 4, "ngFor", "ngForOf"], [1, "seaBird-seg-btn"], ["mode", "md", "value", "lower", 1, "center", 2, "padding-bottom", "0px !important", 3, "click"], ["mode", "md", "value", "upper", 1, "center", 2, "padding-bottom", "0px !important", 3, "click"], [3, "showSeatIcon", "upperAvalibility", "selectedFilterPrice", "selectedPosition", "currentBerthType", "seatData", "showSeatPrice", "showStearing", "seatClicked", "legendClicked", 4, "ngIf"], [3, "seatClicked", "legendClicked", "showSeatIcon", "upperAvalibility", "selectedFilterPrice", "selectedPosition", "currentBerthType", "seatData", "showSeatPrice", "showStearing"], [2, "margin", "4px 8px 4px 8px"], [1, "seabird_fare_row"], ["class", "seabird_seatNum", 4, "ngIf"], [1, "seabird_seatNum"], ["size", "6", 2, "text-align", "end"], ["class", "seabird_fare", 4, "ngIf"], [1, "seabird_fare"], [1, "seabirdPayContainer"], [1, "seabirdPay", "center", 3, "click"], [1, "sb-page-header"], [1, "sb-toolbar"], [1, "sb-results-appbar", "sb-seat-appbar"], ["type", "button", "aria-label", "Back", 1, "sb-icon-btn", 3, "click"], ["src", "./assets/seabird-new/back-arrow-navy.svg", "alt", "", "width", "20", "height", "20"], [1, "sb-appbar__text"], [1, "sb-appbar__title"], ["class", "sb-appbar__subtitle", 4, "ngIf"], ["type", "button", "aria-label", "Bus details", 1, "sb-icon-btn", 3, "click"], ["name", "information-circle-outline"], [1, "sb-seats"], ["class", "sb-seats-note", 4, "ngIf"], ["class", "sb-seats-note sb-seats-note--error", 4, "ngIf"], ["class", "sb-results-empty sb-results-error sb-alert-parent", "role", "alert", 4, "ngIf"], ["class", "sb-deck-card", 3, "sb-is-hidden", 4, "ngIf"], ["class", "sb-seat-footer", 4, "ngIf"], ["class", "sb-bd-backdrop", 3, "click", 4, "ngIf"], [3, "state", "disableDrag", "minimumHeight", "dockedHeight", "shouldBounce", "distanceTop", "stateChange", 4, "ngIf"], [1, "sb-appbar__subtitle"], [1, "sb-seats-note"], [1, "sb-seats-note", "sb-seats-note--error"], ["role", "alert", 1, "sb-results-empty", "sb-results-error", "sb-alert-parent"], ["name", "alert-circle-outline", "aria-hidden", "true"], ["class", "sb-menu sb-seats-bpdp", 4, "ngIf"], ["class", "sb-fare-chips", 3, "sb-is-hidden", 4, "ngIf"], ["class", "sb-fare-chips", "aria-hidden", "true", 4, "ngIf"], ["aria-hidden", "true", 1, "sb-seat-legend"], [1, "sb-seat-legend__item"], [1, "sb-seat-legend__swatch"], [1, "sb-seat-legend-text"], [1, "sb-seat-legend__swatch", "sb-seat-legend__swatch--selected"], [1, "sb-seat-legend__swatch", "sb-seat-legend__swatch--booked"], [1, "sb-seat-legend__swatch", "sb-seat-legend__swatch--women"], ["class", "sb-trip-tabs sb-deck-tabs", "role", "tablist", 3, "sb-is-hidden", 4, "ngIf"], [1, "sb-menu", "sb-seats-bpdp"], ["type", "button", 1, "sb-menu-row", 3, "click"], [1, "sb-menu-row__title"], ["src", "./assets/seabird-new/row-chevron.svg", "alt", "", 1, "sb-menu-row__chevron"], [1, "sb-fare-chips"], ["type", "button", 1, "sb-chip", 3, "click"], ["type", "button", "class", "sb-chip", 3, "sb-chip--selected", "click", 4, "ngFor", "ngForOf"], ["aria-hidden", "true", 1, "sb-fare-chips"], ["class", "sb-skel sb-skel--chip", 3, "animated", 4, "ngFor", "ngForOf"], [1, "sb-skel", "sb-skel--chip", 3, "animated"], ["role", "tablist", 1, "sb-trip-tabs", "sb-deck-tabs"], ["type", "button", "role", "tab", 1, "sb-tab-btn", 3, "click"], [1, "sb-deck-card"], ["class", "sb-seat-skel", "aria-hidden", "true", 4, "ngIf"], [3, "sb-is-hidden", "showSeatIcon", "upperAvalibility", "selectedFilterPrice", "selectedPosition", "currentBerthType", "seatData", "showSeatPrice", "showStearing", "seatClicked", "legendClicked", 4, "ngIf"], ["aria-hidden", "true", 1, "sb-seat-skel"], ["class", "sb-seat-skel__row", 4, "ngFor", "ngForOf"], [1, "sb-seat-skel__row"], [1, "sb-seat-skel__pair"], [1, "sb-skel", "sb-skel--seat", 3, "animated"], ["class", "sb-seat-skel__berth-stack", 4, "ngFor", "ngForOf"], [1, "sb-seat-skel__berth-stack"], [1, "sb-skel", "sb-skel--berth", 3, "animated"], [1, "sb-seat-footer"], [1, "sb-seat-footer__summary"], [1, "sb-seat-footer__seats"], ["class", "sb-seat-footer__total", 4, "ngIf"], ["type", "button", 1, "sb-btn-primary", "sb-seat-footer__btn", 3, "click"], [1, "sb-seat-footer__total"], [1, "sb-bd-backdrop", 3, "click"], [3, "stateChange", "state", "disableDrag", "minimumHeight", "dockedHeight", "shouldBounce", "distanceTop"], [1, "ourbustheme"], ["class", "hd-ln-1", "style", "text-align: left;margin-left: 10px;font-size: 16px;", 4, "ngIf"], ["class", "ourbus-hd-ln", 4, "ngIf"], [1, "ourbustheme", 2, "--background", "#f7f9fb"], ["class", "ourbus-scroll-container", 4, "ngIf"], [3, "seatClicked", "showSeatIcon", "upperAvalibility", "seatData", "selectedFilterPrice", "selectedPosition", "currentBerthType"], ["style", "height: auto;display: block;", "ion-button", "", "class", "bottom  ", 3, "ngClass", 4, "ngIf"], [1, "drawer-content", "ourbustheme"], [1, "hd-ln-1", 2, "text-align", "left", "margin-left", "10px", "font-size", "16px"], ["name", "arrow-forward-outline", 2, "margin-inline", "8px"], [1, "ourbus-hd-ln"], ["src", "./assets/icon/ourbus_header_person_icon.svg", 1, "ourbus-inline-icon"], ["mode", "ios", 1, "tabs", 2, "--background", "#fff", 3, "ngModelChange", "ngModel"], ["value", "lower", 2, "--border-radius", "none", "padding", "10px 0px", 3, "click"], ["value", "upper", 2, "--border-radius", "none", "padding", "10px 0px", 3, "click"], [1, "ourbus-scroll-container"], [2, "color", "#2D2D2D", "text-align", "center", "font-size", "18px", "font-weight", "700"], [1, "ourbus-scroll-content", 2, "margin-left", "20px"], ["size", "3.5", "class", "ourbus-seat-col", 4, "ngFor", "ngForOf"], ["size", "12", "class", "ourbus-seat-col", 4, "ngIf"], ["size", "3.5", 1, "ourbus-seat-col"], [1, "ourbus-legend-seat", 3, "ngStyle"], [3, "src"], [1, "ourbus-legend-txt"], ["size", "12", 1, "ourbus-seat-col"], ["ion-button", "", 1, "bottom", 2, "height", "auto", "display", "block", 3, "ngClass"], [2, "padding", "5px 15px 15px 15px"], [2, "color", "#000000", "font-weight", "700", "font-size", "16px", "margin-left", "5px"], ["size", "8"], ["class", "seat_text", 4, "ngIf"], [2, "color", "#000000", "font-weight", "700", "font-size", "14px"], ["size", "4", 2, "text-align", "end"], [2, "color", "#747474"], ["expand", "block", 1, "ourbus_btn"], [2, "text-align", "center", "color", "#747474", "font-size", "12px"], [1, "seat_text"], [1, "shyaoli-seat-layout-header"], ["mode", "md", 1, "themeone-seat-layout-header", 2, "display", "flex", "height", "50px", "background", "var(--primary)"], [2, "color", "var(--placeholderColor)", 3, "click"], [1, "shyamoli-themeone-seat-layout-text_2", 2, "margin", "auto"], ["class", "shyamoli-seat-segment", "style", "padding: 10px 0px 0px 0px;", 4, "ngIf"], ["style", "position: sticky; top: 0; z-index: 1; background: white; justify-content: left; margin-bottom: 0px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; -ms-overflow-style: none; padding: 10px 0;", "class", "center-hr", 4, "ngIf"], [1, "shyamoli-seat-layout-content"], ["ion-button", "", "class", "themeone-bottom theme1 shyamoli-bottom", 3, "ngClass", 4, "ngIf"], [1, "shyamoli-seat-segment", 2, "padding", "10px 0px 0px 0px"], ["mode", "md", 1, "theme-1-center_2", 2, "border-bottom", "1px solid #a9a9aa", 3, "ngModelChange", "ngModel"], ["mode", "md", "value", "lower", 1, "theme-1-center_2", 3, "click"], ["mode", "md", "value", "upper", 1, "theme-1-center_2", 3, "click"], [1, "center-hr", 2, "position", "sticky", "top", "0", "z-index", "1", "background", "white", "justify-content", "left", "margin-bottom", "0px", "overflow-x", "auto", "white-space", "nowrap", "scrollbar-width", "none", "-ms-overflow-style", "none", "padding", "10px 0"], [1, "themeone-btn-price-filter_2_shyamoli", "center-hr", 2, "margin-left", "40px", "color", "#000000", "min-width", "60px", 3, "click", "ngClass"], [1, "themeone-btn-price-filter_2_shyamoli", "center-hr", 3, "click", "ngClass", "ngStyle"], [2, "height", "88%", "overflow", "scroll"], [3, "seatClicked", "legendClicked", "showSeatIcon", "upperAvalibility", "seatData", "selectedFilterPrice", "selectedPosition", "currentBerthType", "showSeatPrice", "showStearing"], ["ion-button", "", 1, "themeone-bottom", "theme1", "shyamoli-bottom", 3, "ngClass"], [2, "width", "100%", "padding", "10px 20px 10px 20px"], ["size", "7"], [1, "shyamoli-viewbreakup"], ["size", "5", 1, "center-hr", 3, "click"], [1, "themeone-select-pickup-btn", 2, "border-radius", "10px", "font-size", "16px", "font-weight", "600", "font-family", "'Gilroy-Bold'", "width", "160px"]],
+  consts: [[4, "ngIf"], [3, "ngStyle"], ["mode", "md", 1, "themeone-seat-layout-header", 2, "display", "flex", "height", "50px"], ["slot", "start", 2, "position", "absolute", "height", "50px", "padding-left", "5px"], [2, "color", "var(--textFieldPlaceholderColor)", 3, "click"], [2, "margin", "auto", 3, "ngClass"], ["class", "", "style", "padding: 10px 0px 0px 0px;", 4, "ngIf"], ["class", "whole center", 3, "click", 4, "ngIf"], [2, "--background", "white"], ["class", "center err-msg", 4, "ngIf"], ["style", "margin-right:15px", 4, "ngIf"], ["style", "justify-content: left;margin-bottom: 10px;overflow-x: auto;white-space: nowrap; scrollbar-width: none;-ms-overflow-style: none;", "class", "center-hr", 4, "ngIf"], ["ion-button", "", "class", "themeone-bottom theme1", 3, "ngClass", 4, "ngIf"], ["ion-button", "", "class", "themeone-bottom_2 theme1", 3, "ngClass", 4, "ngIf"], [3, "hidden", "disableDrag", "state", "minimumHeight", "dockedHeight", "shouldBounce", "distanceTop", "stateChange", 4, "ngIf"], [1, "", 2, "padding", "10px 0px 0px 0px"], [1, "themeone-seat-segment"], ["mode", "md", 2, "border-bottom", "1px solid #a9a9aa", 3, "ngModelChange", "ngModel", "ngClass"], ["mode", "md", "value", "lower", 3, "click", "ngClass"], [1, "theme-1-segmentLabel"], ["mode", "md", "value", "upper", 3, "click", "ngClass"], ["text-wrap", "", 2, "background-color", "#E4E4E4", "color", "#4A4A4A", "padding", "5px 10px", "border-radius", "5px", "text-align", "center", "margin", "15px", "font-size", "12px", "width", "100%"], [1, "whole", "center", 3, "click"], [1, "legend-box", "center"], ["size", "4", "class", "center", 4, "ngFor", "ngForOf"], ["size", "12", "class", "center", 4, "ngIf"], [1, "bg-close", 2, "display", "none"], ["name", "close-outline", 1, "legend-close", 3, "click"], ["size", "4", 1, "center"], [1, "themeone-legend-seat", "center", 3, "ngStyle"], [1, "themeone-legend-txt"], ["size", "12", 1, "center"], ["class", "themeone-legend-txt", 4, "ngIf"], [1, "center", "err-msg"], [2, "margin-right", "15px"], [1, "ion-activatable", "ripple-parent", 3, "click"], ["ion-button", "", "class", "txt-main", 4, "ngIf"], ["name", "chevron-down-outline", "item-end", ""], ["ion-button", "", 1, "txt-main"], [1, "center-hr", 2, "justify-content", "left", "margin-bottom", "10px", "overflow-x", "auto", "white-space", "nowrap", "scrollbar-width", "none", "-ms-overflow-style", "none"], [1, "hide-scrollbar", 2, "display", "flex", "flex-wrap", "nowrap", "overflow-x", "auto", "width", "100%", "white-space", "nowrap", "scrollbar-width", "none", "-ms-overflow-style", "none"], ["style", "margin-left: 40px; min-width: 60px;", "class", "themeone-btn-price-filter center-hr", 3, "ngClass", "click", 4, "ngIf"], ["style", "margin-left: 40px;color: #000000; min-width: 60px;", "class", "themeone-btn-price-filter_2 center-hr", 3, "ngClass", "click", 4, "ngIf"], [4, "ngFor", "ngForOf"], [1, "themeone-btn-price-filter", "center-hr", 2, "margin-left", "40px", "min-width", "60px", 3, "click", "ngClass"], [1, "themeone-btn-price-filter_2", "center-hr", 2, "margin-left", "40px", "color", "#000000", "min-width", "60px", 3, "click", "ngClass"], ["class", "themeone-btn-price-filter center-hr", 3, "ngClass", "ngStyle", "click", 4, "ngIf"], ["class", "themeone-btn-price-filter_2 center-hr", 3, "ngClass", "ngStyle", "click", 4, "ngIf"], [1, "themeone-btn-price-filter", "center-hr", 3, "click", "ngClass", "ngStyle"], [1, "themeone-btn-price-filter_2", "center-hr", 3, "click", "ngClass", "ngStyle"], [3, "showSeatIcon", "currentBerthType", "selectedPosition", "selectedFilterPrice", "upperAvalibility", "seatData", "seatClicked", "legendClicked", 4, "ngIf"], [3, "seatClicked", "legendClicked", "showSeatIcon", "currentBerthType", "selectedPosition", "selectedFilterPrice", "upperAvalibility", "seatData"], [3, "showSeatIcon", "upperAvalibility", "seatData", "selectedFilterPrice", "selectedPosition", "currentBerthType", "seatClicked", "legendClicked", 4, "ngIf"], [3, "seatClicked", "legendClicked", "showSeatIcon", "upperAvalibility", "seatData", "selectedFilterPrice", "selectedPosition", "currentBerthType"], ["ion-button", "", 1, "themeone-bottom", "theme1", 3, "ngClass"], [2, "width", "100%", "padding", "10px 20px 20px 20px"], ["size", "5"], [1, "themeone-seats"], [1, "themeone-seat-lbl", 2, "color", "var(--placeholderColor)", "font-weight", "normal"], ["class", "themeone-seat-val", 4, "ngIf"], ["style", "color: var(--placeholderColor); font-weight: normal;", "class", "themeone-seat-val", 4, "ngIf"], ["class", "themeone-totalvalue", 4, "ngIf"], [3, "click"], [1, "themeone-viewbreakup"], ["size", "7", 1, "center-hr", 2, "justify-content", "end", 3, "click"], [1, "themeone-select-pickup-btn", 2, "border-radius", "5px", "--background", "var(--iconsAndButtonsColor)", "height", "38px", "width", "auto", "font-size", "14px", "font-weight", "600", "--padding-start", "10px", "--padding-end", "10px"], [1, "themeone-seat-val"], [1, "themeone-seat-val", 2, "color", "var(--placeholderColor)", "font-weight", "normal"], [1, "themeone-totalvalue"], [1, "discounted-fare-original"], [1, "discounted-fare-value", "themeone-totalvalue"], ["ion-button", "", 1, "themeone-bottom_2", "theme1", 3, "ngClass"], ["size", "6"], [1, "themeone-seat-lbl"], ["size", "6", 1, "center-hr", 3, "click"], [2, "border-radius", "5px", "--background", "var(--iconsAndButtonsColor)", "--background-activated", "var(--iconsAndButtonsColor)", "font-size", "12px", "font-weight", "600", "color", "var(--primaryText)"], [3, "stateChange", "hidden", "disableDrag", "state", "minimumHeight", "dockedHeight", "shouldBounce", "distanceTop"], [1, "drawer-content"], ["mode", "md", 1, "bg-cl", "tlbr-center"], ["slot", "start"], ["class", "hd-ln-1", 4, "ngIf"], [1, "hd-ln-2"], ["class", "center-hr", 4, "ngIf"], ["style", "margin-bottom: 10px;", "class", "center-hr", 4, "ngIf"], ["ion-button", "", 1, "bottom", "seat-select-footer", 3, "ngClass"], [1, "seats", "center-hr", 2, "margin-left", "10px", "justify-content", "start !important"], [1, "seat-lbl"], [1, "seat-val"], [1, "fare-vl"], [1, "price"], [1, "default-theme-viewBreakup", 3, "click"], [1, "pay1", "center", 2, "height", "54px", 3, "click"], [1, "hd-ln-1"], [1, "legend-seat", "center", 3, "ngStyle"], [1, "legend-txt"], ["class", "legend-txt", 4, "ngIf"], [1, "center-hr"], [1, "seg-btn"], ["mode", "md", 1, "tabs", 3, "ngModelChange", "ngModel"], ["mode", "md", "value", "lower", 1, "center", 2, "height", "30px", "padding-bottom", "0px !important", 3, "click"], ["mode", "md", "value", "upper", 1, "center", 2, "height", "30px", "padding-bottom", "0px !important", 3, "click"], [1, "center-hr", 2, "margin-bottom", "10px"], [1, "btn-price-filter", "center-hr", 3, "click", "ngClass"], ["class", "btn-price-filter center-hr", 3, "ngClass", "click", 4, "ngFor", "ngForOf"], ["mode", "md", 1, "bg-cl"], [2, "font-weight", "bold"], ["style", "color:var(--placeholderColor) !important; font-size: 13px;", 4, "ngIf"], [2, "--background", "#F1F7FA"], [2, "background", "#F1F7FA"], ["style", "margin:4px 8px 4px 8px;", 4, "ngIf"], ["class", "seabirdPayContainer", 4, "ngIf"], [2, "color", "var(--placeholderColor) !important", "font-size", "13px"], [1, "seaBird_card_1"], ["class", "center-hr", "style", "row-gap: 7px;", 4, "ngIf"], [1, "center-hr", 2, "row-gap", "7px"], [1, "seabird-btn-price-filter", "center-hr", 2, "font-weight", "bold", 3, "click", "ngClass"], ["class", "seabird-btn-price-filter center-hr", "style", "font-weight: bold;", 3, "ngClass", "click", 4, "ngFor", "ngForOf"], [1, "seaBird-seg-btn"], ["mode", "md", "value", "lower", 1, "center", 2, "padding-bottom", "0px !important", 3, "click"], ["mode", "md", "value", "upper", 1, "center", 2, "padding-bottom", "0px !important", 3, "click"], [3, "showSeatIcon", "upperAvalibility", "selectedFilterPrice", "selectedPosition", "currentBerthType", "seatData", "showSeatPrice", "showStearing", "seatClicked", "legendClicked", 4, "ngIf"], [3, "seatClicked", "legendClicked", "showSeatIcon", "upperAvalibility", "selectedFilterPrice", "selectedPosition", "currentBerthType", "seatData", "showSeatPrice", "showStearing"], [2, "margin", "4px 8px 4px 8px"], [1, "seabird_fare_row"], ["class", "seabird_seatNum", 4, "ngIf"], [1, "seabird_seatNum"], ["size", "6", 2, "text-align", "end"], ["class", "seabird_fare", 4, "ngIf"], [1, "seabird_fare"], [1, "seabirdPayContainer"], [1, "seabirdPay", "center", 3, "click"], [1, "sb-page-header"], [1, "sb-toolbar"], [1, "sb-results-appbar", "sb-seat-appbar"], ["type", "button", "aria-label", "Back", 1, "sb-icon-btn", 3, "click"], ["src", "./assets/seabird-new/back-arrow-navy.svg", "alt", "", "width", "20", "height", "20"], [1, "sb-appbar__text"], [1, "sb-appbar__title"], ["class", "sb-appbar__subtitle", 4, "ngIf"], ["type", "button", "aria-label", "Bus details", 1, "sb-icon-btn", 3, "click"], ["name", "information-circle-outline"], [1, "sb-seats"], ["class", "sb-seats-note", 4, "ngIf"], ["class", "sb-seats-note sb-seats-note--error", 4, "ngIf"], ["class", "sb-results-empty sb-results-error sb-alert-parent", "role", "alert", 4, "ngIf"], ["class", "sb-deck-card", 3, "sb-is-hidden", 4, "ngIf"], ["class", "sb-seat-footer", 4, "ngIf"], ["class", "sb-bd-backdrop", 3, "click", 4, "ngIf"], [3, "state", "disableDrag", "minimumHeight", "dockedHeight", "shouldBounce", "distanceTop", "stateChange", 4, "ngIf"], [1, "sb-appbar__subtitle"], [1, "sb-seats-note"], [1, "sb-seats-note", "sb-seats-note--error"], ["role", "alert", 1, "sb-results-empty", "sb-results-error", "sb-alert-parent"], ["name", "alert-circle-outline", "aria-hidden", "true"], ["class", "sb-menu sb-seats-bpdp", 4, "ngIf"], ["class", "sb-fare-chips", 3, "sb-is-hidden", 4, "ngIf"], ["class", "sb-fare-chips", "aria-hidden", "true", 4, "ngIf"], ["aria-hidden", "true", 1, "sb-seat-legend"], [1, "sb-seat-legend__item"], [1, "sb-seat-legend__swatch"], [1, "sb-seat-legend-text"], [1, "sb-seat-legend__swatch", "sb-seat-legend__swatch--selected"], [1, "sb-seat-legend__swatch", "sb-seat-legend__swatch--booked"], [1, "sb-seat-legend__swatch", "sb-seat-legend__swatch--women"], [1, "sb-seat-legend__swatch", "sb-seat-legend__swatch--gents"], ["class", "sb-trip-tabs sb-deck-tabs", "role", "tablist", 3, "sb-is-hidden", 4, "ngIf"], [1, "sb-menu", "sb-seats-bpdp"], ["type", "button", 1, "sb-menu-row", 3, "click"], [1, "sb-menu-row__title"], ["src", "./assets/seabird-new/row-chevron.svg", "alt", "", 1, "sb-menu-row__chevron"], [1, "sb-fare-chips"], ["type", "button", 1, "sb-chip", 3, "click"], ["type", "button", "class", "sb-chip", 3, "sb-chip--selected", "click", 4, "ngFor", "ngForOf"], ["aria-hidden", "true", 1, "sb-fare-chips"], ["class", "sb-skel sb-skel--chip", 3, "animated", 4, "ngFor", "ngForOf"], [1, "sb-skel", "sb-skel--chip", 3, "animated"], ["role", "tablist", 1, "sb-trip-tabs", "sb-deck-tabs"], ["type", "button", "role", "tab", 1, "sb-tab-btn", 3, "click"], [1, "sb-deck-card"], ["class", "sb-seat-skel", "aria-hidden", "true", 4, "ngIf"], [3, "sb-is-hidden", "showSeatIcon", "upperAvalibility", "selectedFilterPrice", "selectedPosition", "currentBerthType", "seatData", "showSeatPrice", "showStearing", "seatClicked", "legendClicked", 4, "ngIf"], ["aria-hidden", "true", 1, "sb-seat-skel"], ["class", "sb-seat-skel__row", 4, "ngFor", "ngForOf"], [1, "sb-seat-skel__row"], [1, "sb-seat-skel__pair"], [1, "sb-skel", "sb-skel--seat", 3, "animated"], ["class", "sb-seat-skel__berth-stack", 4, "ngFor", "ngForOf"], [1, "sb-seat-skel__berth-stack"], [1, "sb-skel", "sb-skel--berth", 3, "animated"], [1, "sb-seat-footer"], [1, "sb-seat-footer__summary"], [1, "sb-seat-footer__seats"], ["class", "sb-seat-footer__total", 4, "ngIf"], ["type", "button", 1, "sb-btn-primary", "sb-seat-footer__btn", 3, "click"], [1, "sb-seat-footer__total"], [1, "sb-bd-backdrop", 3, "click"], [3, "stateChange", "state", "disableDrag", "minimumHeight", "dockedHeight", "shouldBounce", "distanceTop"], [1, "ourbustheme"], ["class", "hd-ln-1", "style", "text-align: left;margin-left: 10px;font-size: 16px;", 4, "ngIf"], ["class", "ourbus-hd-ln", 4, "ngIf"], [1, "ourbustheme", 2, "--background", "#f7f9fb"], ["class", "ourbus-scroll-container", 4, "ngIf"], [3, "seatClicked", "showSeatIcon", "upperAvalibility", "seatData", "selectedFilterPrice", "selectedPosition", "currentBerthType"], ["style", "height: auto;display: block;", "ion-button", "", "class", "bottom  ", 3, "ngClass", 4, "ngIf"], [1, "drawer-content", "ourbustheme"], [1, "hd-ln-1", 2, "text-align", "left", "margin-left", "10px", "font-size", "16px"], ["name", "arrow-forward-outline", 2, "margin-inline", "8px"], [1, "ourbus-hd-ln"], ["src", "./assets/icon/ourbus_header_person_icon.svg", 1, "ourbus-inline-icon"], ["mode", "ios", 1, "tabs", 2, "--background", "#fff", 3, "ngModelChange", "ngModel"], ["value", "lower", 2, "--border-radius", "none", "padding", "10px 0px", 3, "click"], ["value", "upper", 2, "--border-radius", "none", "padding", "10px 0px", 3, "click"], [1, "ourbus-scroll-container"], [2, "color", "#2D2D2D", "text-align", "center", "font-size", "18px", "font-weight", "700"], [1, "ourbus-scroll-content", 2, "margin-left", "20px"], ["size", "3.5", "class", "ourbus-seat-col", 4, "ngFor", "ngForOf"], ["size", "12", "class", "ourbus-seat-col", 4, "ngIf"], ["size", "3.5", 1, "ourbus-seat-col"], [1, "ourbus-legend-seat", 3, "ngStyle"], [3, "src"], [1, "ourbus-legend-txt"], ["size", "12", 1, "ourbus-seat-col"], ["ion-button", "", 1, "bottom", 2, "height", "auto", "display", "block", 3, "ngClass"], [2, "padding", "5px 15px 15px 15px"], [2, "color", "#000000", "font-weight", "700", "font-size", "16px", "margin-left", "5px"], ["size", "8"], ["class", "seat_text", 4, "ngIf"], [2, "color", "#000000", "font-weight", "700", "font-size", "14px"], ["size", "4", 2, "text-align", "end"], [2, "color", "#747474"], ["expand", "block", 1, "ourbus_btn"], [2, "text-align", "center", "color", "#747474", "font-size", "12px"], [1, "seat_text"], [1, "shyaoli-seat-layout-header"], ["mode", "md", 1, "themeone-seat-layout-header", 2, "display", "flex", "height", "50px", "background", "var(--primary)"], [2, "color", "var(--placeholderColor)", 3, "click"], [1, "shyamoli-themeone-seat-layout-text_2", 2, "margin", "auto"], ["class", "shyamoli-seat-segment", "style", "padding: 10px 0px 0px 0px;", 4, "ngIf"], ["style", "position: sticky; top: 0; z-index: 1; background: white; justify-content: left; margin-bottom: 0px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; -ms-overflow-style: none; padding: 10px 0;", "class", "center-hr", 4, "ngIf"], [1, "shyamoli-seat-layout-content"], ["ion-button", "", "class", "themeone-bottom theme1 shyamoli-bottom", 3, "ngClass", 4, "ngIf"], [1, "shyamoli-seat-segment", 2, "padding", "10px 0px 0px 0px"], ["mode", "md", 1, "theme-1-center_2", 2, "border-bottom", "1px solid #a9a9aa", 3, "ngModelChange", "ngModel"], ["mode", "md", "value", "lower", 1, "theme-1-center_2", 3, "click"], ["mode", "md", "value", "upper", 1, "theme-1-center_2", 3, "click"], [1, "center-hr", 2, "position", "sticky", "top", "0", "z-index", "1", "background", "white", "justify-content", "left", "margin-bottom", "0px", "overflow-x", "auto", "white-space", "nowrap", "scrollbar-width", "none", "-ms-overflow-style", "none", "padding", "10px 0"], [1, "themeone-btn-price-filter_2_shyamoli", "center-hr", 2, "margin-left", "40px", "color", "#000000", "min-width", "60px", 3, "click", "ngClass"], [1, "themeone-btn-price-filter_2_shyamoli", "center-hr", 3, "click", "ngClass", "ngStyle"], [2, "height", "88%", "overflow", "scroll"], [3, "seatClicked", "legendClicked", "showSeatIcon", "upperAvalibility", "seatData", "selectedFilterPrice", "selectedPosition", "currentBerthType", "showSeatPrice", "showStearing"], ["ion-button", "", 1, "themeone-bottom", "theme1", "shyamoli-bottom", 3, "ngClass"], [2, "width", "100%", "padding", "10px 20px 10px 20px"], ["size", "7"], [1, "shyamoli-viewbreakup"], ["size", "5", 1, "center-hr", 3, "click"], [1, "themeone-select-pickup-btn", 2, "border-radius", "10px", "font-size", "16px", "font-weight", "600", "font-family", "'Gilroy-Bold'", "width", "160px"]],
   template: function SeatLayoutPage_Template(rf, ctx) {
     if (rf & 1) {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵtemplate"](0, SeatLayoutPage_ng_container_0_Template, 19, 15, "ng-container", 0)(1, SeatLayoutPage_ng_container_1_Template, 35, 22, "ng-container", 0)(2, SeatLayoutPage_ng_container_2_Template, 20, 11, "ng-container", 0)(3, SeatLayoutPage_ng_container_3_Template, 22, 11, "ng-container", 0)(4, SeatLayoutPage_ng_container_4_Template, 18, 21, "ng-container", 0)(5, SeatLayoutPage_ng_container_5_Template, 19, 15, "ng-container", 0);

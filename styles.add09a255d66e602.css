@@ -2378,6 +2378,9 @@ html{font-family:var(--ion-font-family)}@supports(-webkit-touch-callout: none){h
 [data-theme=seabirdThemeNew] .sb-seat-legend__swatch--women {
   border-color: var(--sb-color-women-seat);
 }
+[data-theme=seabirdThemeNew] .sb-seat-legend__swatch--gents {
+  border-color: var(--sb-color-navy);
+}
 [data-theme=seabirdThemeNew] .sb-seat-legend-text {
   font-weight: 500;
 }

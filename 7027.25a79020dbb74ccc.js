@@ -1539,7 +1539,7 @@ function MyBookingsPage_ng_container_3_ion_content_7_ng_container_3_ng_container
     _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵclassProp"]("sb-status-pill--danger", (booking_r30.transactionStatus || "").toLowerCase().indexOf("cancel") > -1)("sb-status-pill--warning", (booking_r30.transactionStatus || "").toLowerCase().indexOf("booked") > -1 && booking_r30.is_e_phone_booking);
     _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵtextInterpolate"]((booking_r30.transactionStatus || "").toLowerCase().indexOf("booked") > -1 && booking_r30.is_e_phone_booking ? "Confirm Booking" : (booking_r30.transactionStatus || "").toLowerCase().indexOf("booked") > -1 ? "CONFIRMEND" : booking_r30.transactionStatus);
+    _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵtextInterpolate"]((booking_r30.transactionStatus || "").toLowerCase().indexOf("booked") > -1 && booking_r30.is_e_phone_booking ? "CONFIRM BOOKING" : (booking_r30.transactionStatus || "").toLowerCase().indexOf("booked") > -1 ? "CONFIRMED" : booking_r30.transactionStatus);
     _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵadvance"](5);
     _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵtextInterpolate2"]("", booking_r30.origin, " \u2192 ", booking_r30.destination, "");
     _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵadvance"](2);

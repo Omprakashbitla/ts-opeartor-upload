@@ -13488,7 +13488,7 @@ class PaymentDetailsPage {
     this.serviceTaxAmount = isServiceTaxApplicable ? this.commonService.calculateAmountByPercentage(this.netBookingAmount, ((_this$taxCharges3 = this.taxCharges) === null || _this$taxCharges3 === void 0 ? void 0 : _this$taxCharges3.serviceTaxPercentage) || 0) : 0;
     if (this.isReturn) {
       var _this$taxChargesRetur3;
-      this.offerCouponAmountReturn = this.appliedOfferCoupon.discount_amount;
+      this.offerCouponAmountReturn = this.appliedOfferCoupon ? this.appliedOfferCoupon.discount_amount : 0;
       this.discountAmountReturn = this.offerCouponAmountReturn;
       if (this.couponAmount) {
         this.netBookingAmountReturn = this.totalBookingAmountReturn - this.discountAmountReturn - this.couponAmount < 0 ? 0 : this.netBookingAmountBeforeCoupon - this.discountAmount - this.couponAmount;
@@ -17651,6 +17651,7 @@ class PaymentDetailsPage {
         // this.walletBookingPopup();
         setTimeout(() => {
           _this13.getFare();
+          _this13.getWalletDetails();
         }, 1000);
       }
     })();

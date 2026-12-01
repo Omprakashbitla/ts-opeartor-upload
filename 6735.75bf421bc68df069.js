@@ -4090,11 +4090,11 @@ function BookingDetailsPage_ng_container_3_ng_container_1_div_7_Template(rf, ctx
   if (rf & 2) {
     const v_r68 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]().ngIf;
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st == "Booked" || v_r68.st == "Confirmed");
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st == "Booked" || v_r68.st == "Confirmed" || (v_r68.st == null ? null : v_r68.st.toLowerCase()) == "partially cancelled");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st == "Cancelled");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st != "Booked" && v_r68.st != "Confirmed" && v_r68.st != "Cancelled");
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st != "Booked" && v_r68.st != "Confirmed" && v_r68.st != "Cancelled" && (v_r68.st == null ? null : v_r68.st.toLowerCase()) !== "partially cancelled");
   }
 }
 function BookingDetailsPage_ng_container_3_ng_container_1_ng_container_9_Template(rf, ctx) {
@@ -4476,16 +4476,17 @@ function BookingDetailsPage_ng_container_3_ng_container_1_ng_template_20_Templat
   if (rf & 2) {
     const t_r71 = ctx.t;
     const label_r70 = ctx.label;
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](3);
+    const v_r68 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]().ngIf;
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", label_r70);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵattribute"]("aria-label", "Ticket " + t_r71.ticket_number);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](6);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](t_r71.ticket_number);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction2"](29, _c10, t_r71.ticket_status == "Booked" || t_r71.ticket_status == "Confirmed", t_r71.ticket_status == "Cancelled"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction2"](29, _c10, t_r71.ticket_status == "Booked" || t_r71.ticket_status == "Confirmed" || (v_r68.st == null ? null : v_r68.st.toLowerCase()) == "partially cancelled", t_r71.ticket_status == "Cancelled"));
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](t_r71.ticket_status == "Booked" || t_r71.ticket_status == "Confirmed" ? "CONFIRMED" : _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpipeBind1"](10, 24, t_r71.ticket_status));
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](t_r71.ticket_status == "Booked" || t_r71.ticket_status == "Confirmed" || (v_r68.st == null ? null : v_r68.st.toLowerCase()) == "partially cancelled" ? "CONFIRMED" : _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpipeBind1"](10, 24, t_r71.ticket_status));
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](5);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](t_r71.dep_time || "\u2014");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);
@@ -4601,7 +4602,7 @@ function BookingDetailsPage_ng_container_3_ng_container_1_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("fullscreen", true);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction3"](13, _c6, v_r68.st == "Booked" || v_r68.st == "Confirmed", v_r68.st == "Cancelled", v_r68.st && v_r68.st != "Booked" && v_r68.st != "Confirmed" && v_r68.st != "Cancelled"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction3"](13, _c6, v_r68.st == "Booked" || v_r68.st == "Confirmed" || (v_r68.st == null ? null : v_r68.st.toLowerCase()) == "partially cancelled", v_r68.st == "Cancelled", v_r68.st && v_r68.st != "Booked" && v_r68.st != "Confirmed" && v_r68.st != "Cancelled" && (v_r68.st == null ? null : v_r68.st.toLowerCase()) !== "partially cancelled"));
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](4);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", ctx_r1.ticketDetails && !ctx_r1.isRoundTrip && v_r68.st != "Cancelled" && v_r68.st != "Pending" && (ctx_r1.ticketDetails.sharing_pdf_link || ctx_r1.ticketDetails.sharing_pdf_link_ios));
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
@@ -4609,13 +4610,13 @@ function BookingDetailsPage_ng_container_3_ng_container_1_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", !v_r68.st);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st == "Booked" || v_r68.st == "Confirmed");
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st == "Booked" || v_r68.st == "Confirmed" || (v_r68.st == null ? null : v_r68.st.toLowerCase()) == "partially cancelled");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st == "Cancelled");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st == "Pending");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st && v_r68.st != "Booked" && v_r68.st != "Confirmed" && v_r68.st != "Cancelled" && v_r68.st != "Pending");
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", v_r68.st && v_r68.st != "Booked" && v_r68.st != "Confirmed" && v_r68.st != "Cancelled" && v_r68.st != "Pending" && (v_r68.st == null ? null : v_r68.st.toLowerCase()) !== "partially cancelled");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", !v_r68.st);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
