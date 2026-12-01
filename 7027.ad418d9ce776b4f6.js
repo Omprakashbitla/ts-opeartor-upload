@@ -2953,37 +2953,57 @@ class MyBookingsPage {
               this.errMsg = true;
             }
           }
-          if (result.body.web_bookings) {
-            for (let i = 0; i < result.body.web_bookings.length; i++) {
+          if (result.body.web_bookings && result.body.web_bookings.length > 0) {
+            const webBookingMap = {};
+            for (const wb of result.body.web_bookings) {
+              if (webBookingMap[wb.pnr_number]) {
+                webBookingMap[wb.pnr_number].seat_numbers += ',' + wb.seat_numbers;
+              } else {
+                webBookingMap[wb.pnr_number] = {
+                  ...wb
+                };
+              }
+            }
+            for (const pnr of Object.keys(webBookingMap)) {
+              const wb = webBookingMap[pnr];
               let booking = {};
-              booking.createdOn = this.dateService.getDate(result.body.web_bookings[i].created_at, 'dd/mm/yyyy') + ' ' + this.dateService.getTime(result.body.web_bookings[i].created_at);
-              booking.pnrNumber = result.body.web_bookings[i].pnr_number;
-              booking.landmark = result.body.web_bookings[i].landmark ? result.body.web_bookings[i].landmark : "At Junction, towards HAL";
-              booking.seatNumbers = result.body.web_bookings[i].seat_numbers ? result.body.web_bookings[i].seat_numbers : "6E";
-              booking.boardingPoint = result.body.web_bookings[i].boarding_point ? result.body.web_bookings[i].boarding_point : "Silkboard";
-              booking.time = result.body.web_bookings[i].time ? result.body.web_bookings[i].time : "06:30 PM";
-              // booking.time = "06:30 PM";
-              booking.createdOn = moment__WEBPACK_IMPORTED_MODULE_2___default()(result.body.transactions[i].created_at, "DD/MM/YYYY HH:mm A").format("DD MMM YYYY, hh:mm A");
-              booking.pnrNumber = result.body.transactions[i].pnr_number;
-              booking.landmark = result.body.transactions[i].landmark ? result.body.transactions[i].landmark : "N/A";
-              booking.seatNumbers = result.body.transactions[i].seat_numbers ? result.body.transactions[i].seat_numbers : "N/A";
-              booking.boardingPoint = result.body.transactions[i].boarding_point ? result.body.transactions[i].boarding_point : "N/A";
-              booking.time = result.body.transactions[i].time ? result.body.transactions[i].time : "N/A";
-              booking.weekDay = moment__WEBPACK_IMPORTED_MODULE_2___default()(result.body.transactions[i].travel_date, "YYYY-MM-DD").format("ddd").toUpperCase(); /** @note for new theme-1 */
-              booking.month = moment__WEBPACK_IMPORTED_MODULE_2___default()(result.body.transactions[i].travel_date, "YYYY-MM-DD").format("MMM").toUpperCase();
-              booking.serviceNumber = result.body.web_bookings[i].service_number;
-              booking.web_bookingstatus = result.body.web_bookings[i].transaction_status;
-              booking.travelDate = this.dateService.changeDateFormat(result.body.web_bookings[i].travel_date, 'yyyy-mm-dd', 'dd/mm/yyyy');
-              let d = new Date(result.body.web_bookings[i].travel_date);
-              booking.travelDateRaw = result.body.web_bookings[i].travel_date;
+              booking.createdOn = moment__WEBPACK_IMPORTED_MODULE_2___default()(wb.created_at).format("DD MMM YYYY, hh:mm A");
+              booking.pnrNumber = wb.pnr_number;
+              booking.landmark = wb.landmark ? wb.landmark : "N/A";
+              booking.seatNumbers = wb.seat_numbers ? wb.seat_numbers : "N/A";
+              booking.boardingPoint = wb.boarding_point ? wb.boarding_point : "N/A";
+              booking.time = wb.time ? wb.time : "N/A";
+              booking.weekDay = moment__WEBPACK_IMPORTED_MODULE_2___default()(wb.travel_date, "YYYY-MM-DD").format("ddd").toUpperCase();
+              booking.month = moment__WEBPACK_IMPORTED_MODULE_2___default()(wb.travel_date, "YYYY-MM-DD").format("MMM").toUpperCase();
+              booking.id = wb.id;
+              booking.serviceNumber = wb.service_number;
+              booking.web_bookingstatus = wb.transaction_status;
+              booking.transactionStatus = wb.transaction_status;
+              booking.travelDate = this.dateService.changeDateFormat(wb.travel_date, 'yyyy-mm-dd', 'dd/mm/yyyy');
+              const d = new Date(wb.travel_date);
+              booking.travelDateRaw = wb.travel_date;
               booking.travelDay = d.getDate();
               booking.travelMonth = this.util.getMonthName(d.getMonth() + 1);
               booking.travelYear = d.getFullYear();
-              booking.origin = this.commonService.getCityById(result.body.web_bookings[i].origin_id)[0];
-              booking.destination = this.commonService.getDestinationNameById(result.body.web_bookings[i].destination_id)[0];
-              booking.isFeedbackSubmitted = result.body.transactions[i].is_feedback_submitted ? result.body.transactions[i].is_feedback_submitted : false;
-              // booking.created_at = result.body.transactions[i].createdOn ? result.body.transactions[i].createdOn: result.body.web_bookings[i].createdOn;
-              // this.webBookings.push(booking);
+              booking.origin = wb.origin_name;
+              booking.destination = wb.destination_name;
+              booking.isFeedbackSubmitted = false;
+              booking.created_at = wb.created_at;
+              booking.is_in_journey = false;
+              booking.is_e_phone_booking = false;
+              booking.wallet_booking = false;
+              booking.latitude = null;
+              booking.longitude = null;
+              this.bookings.push(booking);
+            }
+            this.getBookingList(0);
+            this.getTodaysBookingList();
+            this.getYesterdaysBookingList();
+            if (this.bookingsListToday.length == 0) {
+              this.errMsgTdy = true;
+            }
+            if (this.bookingsList.length == 0) {
+              this.errMsg = true;
             }
           }
           // this.origins = this.commonStorage.getItem('origins');
