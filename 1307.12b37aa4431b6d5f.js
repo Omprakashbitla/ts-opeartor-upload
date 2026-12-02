@@ -1448,10 +1448,10 @@ class LoginPage {
   }
   ngOnInit() {}
   gotoForgotPassword() {
-    this.navCtrl.navigateRoot('forgot-password');
+    this.navCtrl.navigateForward('forgot-password');
   }
   gotoOtpLogin() {
-    this.navCtrl.navigateRoot('otp-login');
+    this.navCtrl.navigateForward('otp-login');
   }
   gotoSignUp() {
     this.navCtrl.navigateRoot('sign-up');

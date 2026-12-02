@@ -3623,15 +3623,15 @@ function PaymentDetailsPage_ng_container_1_ion_card_62_div_5_ion_row_1_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row")(1, "ion-col", 394);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](2, "ion-radio", 395);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 396)(4, "ion-item", 397)(5, "div", 398);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](6, "ion-label", 399);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 396)(4, "ion-item", 397)(5, "div", 398)(6, "ion-label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](7, "span", 399);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()()();
   }
   if (rf & 2) {
     const oCoupon_r68 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵpropertyInterpolate"]("value", oCoupon_r68 == null ? null : oCoupon_r68.coupon_code);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](5);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", oCoupon_r68.coupon_code, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
@@ -3639,20 +3639,20 @@ function PaymentDetailsPage_ng_container_1_ion_card_62_div_5_ion_row_2_Template(
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](1, "ion-col", 394);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 400);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](3, "ion-label", 399);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 400)(3, "ion-label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](4, "span", 399);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
     const oCoupon_r68 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", oCoupon_r68.description, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_1_ion_card_62_div_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "div");
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](1, PaymentDetailsPage_ng_container_1_ion_card_62_div_5_ion_row_1_Template, 7, 2, "ion-row", 4)(2, PaymentDetailsPage_ng_container_1_ion_card_62_div_5_ion_row_2_Template, 4, 1, "ion-row", 4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](1, PaymentDetailsPage_ng_container_1_ion_card_62_div_5_ion_row_1_Template, 8, 2, "ion-row", 4)(2, PaymentDetailsPage_ng_container_1_ion_card_62_div_5_ion_row_2_Template, 5, 1, "ion-row", 4);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -3727,9 +3727,9 @@ function PaymentDetailsPage_ng_container_1_ion_card_63_div_5_ion_row_1_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](1, "ion-col", 394);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](2, "ion-radio", 407);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 400)(4, "ion-item", 408)(5, "div", 398);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](6, "ion-label", 399);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 400)(4, "ion-item", 408)(5, "div", 398)(6, "ion-label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](7, "span", 399);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()()();
   }
   if (rf & 2) {
     const ctx_r70 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]();
@@ -3739,7 +3739,7 @@ function PaymentDetailsPage_ng_container_1_ion_card_63_div_5_ion_row_1_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵpropertyInterpolate2"]("value", "", pCoupon_r72 == null ? null : pCoupon_r72.coupon_code, ",", i_r73, "");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("disabled", ctx_r1.payAmount < 1000);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](5);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", pCoupon_r72.coupon_code, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
@@ -3747,20 +3747,20 @@ function PaymentDetailsPage_ng_container_1_ion_card_63_div_5_ion_row_2_Template(
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](1, "ion-col", 394);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 400);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](3, "ion-label", 399);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 400)(3, "ion-label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](4, "span", 399);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
     const pCoupon_r72 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", pCoupon_r72.description, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_1_ion_card_63_div_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "div", 405);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](1, PaymentDetailsPage_ng_container_1_ion_card_63_div_5_ion_row_1_Template, 7, 5, "ion-row", 406)(2, PaymentDetailsPage_ng_container_1_ion_card_63_div_5_ion_row_2_Template, 4, 1, "ion-row", 4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](1, PaymentDetailsPage_ng_container_1_ion_card_63_div_5_ion_row_1_Template, 8, 5, "ion-row", 406)(2, PaymentDetailsPage_ng_container_1_ion_card_63_div_5_ion_row_2_Template, 5, 1, "ion-row", 4);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -7612,7 +7612,7 @@ function PaymentDetailsPage_ng_container_3_ion_card_60_div_5_ion_row_1_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](2, "ion-radio", 395);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 396)(4, "ion-item", 408)(5, "div", 398)(6, "ion-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtext"](7);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](7, "span", 399);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()()();
   }
   if (rf & 2) {
@@ -7620,7 +7620,7 @@ function PaymentDetailsPage_ng_container_3_ion_card_60_div_5_ion_row_1_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵpropertyInterpolate"]("value", oCoupon_r169 == null ? null : oCoupon_r169.coupon_code);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtextInterpolate"](oCoupon_r169.coupon_code);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", oCoupon_r169.coupon_code, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_3_ion_card_60_div_5_ion_row_2_Template(rf, ctx) {
@@ -7628,13 +7628,13 @@ function PaymentDetailsPage_ng_container_3_ion_card_60_div_5_ion_row_2_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](1, "ion-col", 394);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 400)(3, "ion-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtext"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](4, "span", 399);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
     const oCoupon_r169 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtextInterpolate"](oCoupon_r169.description);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", oCoupon_r169.description, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_3_ion_card_60_div_5_Template(rf, ctx) {
@@ -7716,7 +7716,7 @@ function PaymentDetailsPage_ng_container_3_ion_card_61_div_5_ion_row_1_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](2, "ion-radio", 407);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 400)(4, "ion-item", 408)(5, "div", 398)(6, "ion-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtext"](7);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](7, "span", 399);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()()();
   }
   if (rf & 2) {
@@ -7728,7 +7728,7 @@ function PaymentDetailsPage_ng_container_3_ion_card_61_div_5_ion_row_1_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵpropertyInterpolate2"]("value", "", pCoupon_r173 == null ? null : pCoupon_r173.coupon_code, ",", i_r174, "");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("disabled", ctx_r1.payAmount < 1000);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtextInterpolate"](pCoupon_r173.coupon_code);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", pCoupon_r173.coupon_code, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_3_ion_card_61_div_5_ion_row_2_Template(rf, ctx) {
@@ -7736,13 +7736,13 @@ function PaymentDetailsPage_ng_container_3_ion_card_61_div_5_ion_row_2_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](1, "ion-col", 394);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 400)(3, "ion-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtext"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](4, "span", 399);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
     const pCoupon_r173 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtextInterpolate"](pCoupon_r173.description);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", pCoupon_r173.description, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_3_ion_card_61_div_5_Template(rf, ctx) {
@@ -9077,15 +9077,15 @@ function PaymentDetailsPage_ng_container_4_ion_content_2_ion_card_6_div_5_ion_ro
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row")(1, "ion-col", 394);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](2, "ion-radio", 395);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 396)(4, "ion-item", 733)(5, "div", 398);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](6, "ion-label", 399);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 396)(4, "ion-item", 733)(5, "div", 398)(6, "ion-label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](7, "span", 399);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()()();
   }
   if (rf & 2) {
     const oCoupon_r214 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵpropertyInterpolate"]("value", oCoupon_r214 == null ? null : oCoupon_r214.coupon_code);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](5);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", oCoupon_r214.coupon_code, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
@@ -9093,20 +9093,20 @@ function PaymentDetailsPage_ng_container_4_ion_content_2_ion_card_6_div_5_ion_ro
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](1, "ion-col", 394);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 400);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](3, "ion-label", 399);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 400)(3, "ion-label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](4, "span", 399);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
     const oCoupon_r214 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", oCoupon_r214.description, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_4_ion_content_2_ion_card_6_div_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "div");
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](1, PaymentDetailsPage_ng_container_4_ion_content_2_ion_card_6_div_5_ion_row_1_Template, 7, 2, "ion-row", 4)(2, PaymentDetailsPage_ng_container_4_ion_content_2_ion_card_6_div_5_ion_row_2_Template, 4, 1, "ion-row", 4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](1, PaymentDetailsPage_ng_container_4_ion_content_2_ion_card_6_div_5_ion_row_1_Template, 8, 2, "ion-row", 4)(2, PaymentDetailsPage_ng_container_4_ion_content_2_ion_card_6_div_5_ion_row_2_Template, 5, 1, "ion-row", 4);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -9166,11 +9166,11 @@ function PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_3_
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtextInterpolate"](ctx_r1.appliedCouponname);
   }
 }
-function PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_ion_row_1_ion_col_7_Template(rf, ctx) {
+function PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_ion_row_1_ion_col_8_Template(rf, ctx) {
   if (rf & 1) {
     const _r220 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵgetCurrentView"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-col", 741)(1, "button", 742);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵlistener"]("click", function PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_ion_row_1_ion_col_7_Template_button_click_1_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵlistener"]("click", function PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_ion_row_1_ion_col_8_Template_button_click_1_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵrestoreView"](_r220);
       const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"](7);
       return _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵresetView"](ctx_r1.removeCoupons());
@@ -9194,10 +9194,10 @@ function PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](1, "ion-col", 394);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](2, "ion-radio", 407);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 738)(4, "ion-item", 739)(5, "div", 398);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](6, "ion-label", 399);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](7, PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_ion_row_1_ion_col_7_Template, 3, 0, "ion-col", 740);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 738)(4, "ion-item", 739)(5, "div", 398)(6, "ion-label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](7, "span", 399);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](8, PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_ion_row_1_ion_col_8_Template, 3, 0, "ion-col", 740);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -9208,7 +9208,7 @@ function PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵpropertyInterpolate2"]("value", "", pCoupon_r218 == null ? null : pCoupon_r218.coupon_code, ",", i_r219, "");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("disabled", ctx_r1.payAmount < 1000);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](5);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", pCoupon_r218.coupon_code, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("ngIf", (ctx_r1.promoCoupon == null ? null : ctx_r1.promoCoupon.split(",")[0]) === (pCoupon_r218 == null ? null : pCoupon_r218.coupon_code));
@@ -9218,20 +9218,20 @@ function PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](1, "ion-col", 394);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 743);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](3, "ion-label", 399);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 743)(3, "ion-label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](4, "span", 399);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
     const pCoupon_r218 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", pCoupon_r218.description, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "div", 405);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](1, PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_ion_row_1_Template, 8, 6, "ion-row", 406)(2, PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_ion_row_2_Template, 4, 1, "ion-row", 4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](1, PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_ion_row_1_Template, 9, 6, "ion-row", 406)(2, PaymentDetailsPage_ng_container_4_ion_content_2_div_7_ion_card_1_div_5_ion_row_2_Template, 5, 1, "ion-row", 4);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -11187,15 +11187,15 @@ function PaymentDetailsPage_ng_container_5_ion_card_76_div_5_ion_row_1_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row")(1, "ion-col", 879);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](2, "ion-radio", 395);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 880)(4, "ion-item", 881)(5, "div", 882);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](6, "ion-label", 399);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 880)(4, "ion-item", 881)(5, "div", 882)(6, "ion-label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](7, "span", 399);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()()();
   }
   if (rf & 2) {
     const oCoupon_r266 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵpropertyInterpolate"]("value", oCoupon_r266 == null ? null : oCoupon_r266.coupon_code);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](5);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", oCoupon_r266.coupon_code, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
@@ -11203,20 +11203,20 @@ function PaymentDetailsPage_ng_container_5_ion_card_76_div_5_ion_row_2_Template(
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](1, "ion-col", 394);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 880);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](3, "ion-label", 399);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 880)(3, "ion-label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](4, "span", 399);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
     const oCoupon_r266 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", oCoupon_r266.description, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_5_ion_card_76_div_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "div");
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](1, PaymentDetailsPage_ng_container_5_ion_card_76_div_5_ion_row_1_Template, 7, 2, "ion-row", 4)(2, PaymentDetailsPage_ng_container_5_ion_card_76_div_5_ion_row_2_Template, 4, 1, "ion-row", 4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtemplate"](1, PaymentDetailsPage_ng_container_5_ion_card_76_div_5_ion_row_1_Template, 8, 2, "ion-row", 4)(2, PaymentDetailsPage_ng_container_5_ion_card_76_div_5_ion_row_2_Template, 5, 1, "ion-row", 4);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -11292,7 +11292,7 @@ function PaymentDetailsPage_ng_container_5_ion_card_77_div_5_ion_row_1_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](2, "ion-radio", 407);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](3, "ion-col", 880)(4, "ion-item", 881)(5, "div", 882)(6, "ion-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtext"](7);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](7, "span", 399);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()()()();
   }
   if (rf & 2) {
@@ -11304,7 +11304,7 @@ function PaymentDetailsPage_ng_container_5_ion_card_77_div_5_ion_row_1_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵpropertyInterpolate2"]("value", "", pCoupon_r270 == null ? null : pCoupon_r270.coupon_code, ",", i_r271, "");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("disabled", ctx_r1.payAmount < 1000);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtextInterpolate"](pCoupon_r270.coupon_code);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", pCoupon_r270.coupon_code, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_5_ion_card_77_div_5_ion_row_2_Template(rf, ctx) {
@@ -11312,13 +11312,13 @@ function PaymentDetailsPage_ng_container_5_ion_card_77_div_5_ion_row_2_Template(
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](0, "ion-row");
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](1, "ion-col", 394);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementStart"](2, "ion-col", 880)(3, "ion-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtext"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelement"](4, "span", 399);
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
     const pCoupon_r270 = _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵnextContext"]().$implicit;
     _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵadvance"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵtextInterpolate"](pCoupon_r270.description);
+    _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵproperty"]("innerHTML", pCoupon_r270.description, _angular_core__WEBPACK_IMPORTED_MODULE_14__["ɵɵsanitizeHtml"]);
   }
 }
 function PaymentDetailsPage_ng_container_5_ion_card_77_div_5_Template(rf, ctx) {
@@ -12932,7 +12932,7 @@ class PaymentDetailsPage {
   }
   defaultCall() {
     try {
-      var _this$taxCharges, _this$taxCharges2;
+      var _this$globalData$ARRI, _this$reservationData, _this$taxCharges, _this$taxCharges2;
       this.passengerDetails = this.commonStorage.localGet("passengerDetails");
       this.seatDetails_gender_age = this.passengerDetails.seat_details.map(({
         sex,
@@ -12942,6 +12942,9 @@ class PaymentDetailsPage {
         age
       }));
       this.reservationData = this.commonStorage.localGet("reservationData");
+      if (!((_this$globalData$ARRI = this.globalData.ARRIVAL_DATE) !== null && _this$globalData$ARRI !== void 0 && _this$globalData$ARRI.day) && (_this$reservationData = this.reservationData) !== null && _this$reservationData !== void 0 && (_this$reservationData = _this$reservationData.droppingStage) !== null && _this$reservationData !== void 0 && _this$reservationData.travel_date) {
+        this.globalData.ARRIVAL_DATE = this.dateService.getDateObject(this.reservationData.droppingStage.travel_date);
+      }
       this.selectedSeatsToBook = this.reservationData.selectedSeatsToBook;
       this.setPGs();
       this.metaData = this.commonStorage.localGet("metaData");
@@ -12999,8 +13002,12 @@ class PaymentDetailsPage {
       //     this.bookType = '1';
       // }
       if (this.isReturn) {
+        var _this$globalData$ARRI2, _this$reservationData2;
         this.returnSeatDetails = this.commonStorage.localGet("returnSeatDetails");
         this.reservationDataReturn = this.commonStorage.localGet("reservationDataReturn");
+        if (!((_this$globalData$ARRI2 = this.globalData.ARRIVAL_DATE_RETURN) !== null && _this$globalData$ARRI2 !== void 0 && _this$globalData$ARRI2.day) && (_this$reservationData2 = this.reservationDataReturn) !== null && _this$reservationData2 !== void 0 && (_this$reservationData2 = _this$reservationData2.droppingStage) !== null && _this$reservationData2 !== void 0 && _this$reservationData2.travel_date) {
+          this.globalData.ARRIVAL_DATE_RETURN = this.dateService.getDateObject(this.reservationDataReturn.droppingStage.travel_date);
+        }
         this.selectedRouteReturn = this.commonStorage.getItem('selectedRouteReturn');
         this.fareDetailsReturn = this.commonStorage.getItem("fareDetailsReturn");
         this.netBookingAmountReturn = this.fareDetailsReturn.netBookingAmount;
@@ -15533,8 +15540,8 @@ class PaymentDetailsPage {
    * Book round trip method
    */
   bookRoundTicket(platformNumber) {
-    var _this$reservationData,
-      _this$reservationData2,
+    var _this$reservationData3,
+      _this$reservationData4,
       _this9 = this;
     const isPayBitla = this.metaData.pgCharges.some(item => item.pay_gay_type_id === 32);
     if (!this.util.checkConnection()) {
@@ -15560,7 +15567,7 @@ class PaymentDetailsPage {
     pathForBooking += "&destination_id=" + this.reservationData.destinationId;
     pathForBooking += "&boarding_at=" + (this.reservationData.boardingStage ? this.reservationData.boardingStage.id : '');
     pathForBooking += "&drop_off=" + (this.reservationData.droppingStage ? this.reservationData.droppingStage.id : '');
-    pathForBooking += "&no_of_seats=" + ((_this$reservationData = this.reservationData.selectedSeatsToBook) === null || _this$reservationData === void 0 ? void 0 : _this$reservationData.length);
+    pathForBooking += "&no_of_seats=" + ((_this$reservationData3 = this.reservationData.selectedSeatsToBook) === null || _this$reservationData3 === void 0 ? void 0 : _this$reservationData3.length);
     if (this.paymentType) if (this.isWPBooking) {
       pathForBooking += "&referral_code=&pay_gay_type=" + 58;
       pathForBooking += "&native_app_type=" + 14;
@@ -15571,7 +15578,7 @@ class PaymentDetailsPage {
     pathForBooking += "&return_reservation_id=" + this.reservationDataReturn.reserveId;
     pathForBooking += "&return_boarding_at=" + (this.reservationDataReturn.boardingStage ? this.reservationDataReturn.boardingStage.id : '');
     pathForBooking += "&return_drop_off=" + (this.reservationDataReturn.droppingStage ? this.reservationDataReturn.droppingStage.id : '');
-    pathForBooking += "&no_of_seats_r=" + ((_this$reservationData2 = this.reservationDataReturn.selectedSeatsToBook) === null || _this$reservationData2 === void 0 ? void 0 : _this$reservationData2.length);
+    pathForBooking += "&no_of_seats_r=" + ((_this$reservationData4 = this.reservationDataReturn.selectedSeatsToBook) === null || _this$reservationData4 === void 0 ? void 0 : _this$reservationData4.length);
     if (this.payFromWallet) {
       pathForBooking += "&is_wallet_booking=true";
     }
@@ -15869,20 +15876,6 @@ class PaymentDetailsPage {
             });
             //on url load stop
             browser.on('loadstop').subscribe(function (event) {
-              browser.executeScript({
-                code: "var key = 'hidden'; var keyval = 'yes'; localStorage.setItem('hidden',''); var button = document.createElement('Button'); button.innerHTML = 'Hide Map'; button.style = 'top:0;right:0;position:fixed;'; document.body.appendChild(button); button.setAttribute('onclick','localStorage.setItem(key,keyval);');"
-              });
-              var loop = setInterval(function () {
-                browser.executeScript({
-                  code: "localStorage.getItem( 'hidden' )"
-                }), function (values) {
-                  var hidden = values[0];
-                  if (hidden === 'yes') {
-                    clearInterval(loop);
-                    browser.hide();
-                  }
-                };
-              });
               prevUrl = event.url;
               if (self.platform.is('android')) browser.insertCSS({
                 code: "input{-webkit-user-select: none !important;}input[type=submit],input[type=button]{-webkit-user-select: auto !important;}"
@@ -16476,8 +16469,25 @@ class PaymentDetailsPage {
         }
       };
       console.log("options", options);
+      let success;
       try {
-        const success = yield capacitor_razorpay__WEBPACK_IMPORTED_MODULE_9__.Checkout.open(options);
+        success = yield capacitor_razorpay__WEBPACK_IMPORTED_MODULE_9__.Checkout.open(options);
+      } catch (error) {
+        console.error("Razorpay Payment Failed:", error);
+        if (_this0.metaData.msiteFolder == 'ourbustheme') {
+          _this0.paymentFailedLoader();
+        } else {
+          _this0.firebaseAnalyticsService.logCustomEvent('razorpay_payment_failed', {
+            page: 'Payment Details Page'
+          });
+          _this0.paymentFailed = true;
+        }
+        _this0.viewTicket = false;
+        _this0.apiFactory.paymentFailureCall(ticketData.pnr_number, ticketData.order_id).subscribe(result => {}, err => {});
+        return;
+      }
+      try {
+        var _successData;
         console.log("Razorpay Success Response:", success);
         let successData;
         if (typeof success.response === 'string') {
@@ -16485,9 +16495,11 @@ class PaymentDetailsPage {
         } else {
           successData = success.response;
         }
-        const razorpayPaymentId = successData.razorpay_payment_id;
+        const razorpayPaymentId = (_successData = successData) === null || _successData === void 0 ? void 0 : _successData.razorpay_payment_id;
         if (!razorpayPaymentId) {
-          throw new Error("Payment ID not received from Razorpay.");
+          console.error("Razorpay checkout resolved without razorpay_payment_id. Not calling conpay success/failure API.", success);
+          _this0.openTicketWithoutPaymentConfirmation(ticketData);
+          return;
         }
         _this0.firebaseAnalyticsService.logCustomEvent('razorpay_payment_success', {
           page: 'Payment Details Page'
@@ -16552,19 +16564,38 @@ class PaymentDetailsPage {
           }
         }
       } catch (error) {
-        console.error("Razorpay Payment Failed:", error);
-        if (_this0.metaData.msiteFolder == 'ourbustheme') {
-          _this0.paymentFailedLoader();
-        } else {
-          _this0.firebaseAnalyticsService.logCustomEvent('razorpay_payment_failed', {
-            page: 'Payment Details Page'
-          });
-          _this0.paymentFailed = true;
+        console.error("Error after Razorpay checkout resolved. Payment is not reported as failed:", error);
+        if (!_this0.viewTicket) {
+          _this0.openTicketWithoutPaymentConfirmation(ticketData);
         }
-        _this0.viewTicket = false;
-        _this0.apiFactory.paymentFailureCall(ticketData.pnr_number, ticketData.order_id).subscribe(result => {}, err => {});
       }
     })();
+  }
+  openTicketWithoutPaymentConfirmation(ticketData) {
+    try {
+      if (this.isReturn) {
+        this.clearReturnJourney();
+        this.commonStorage.localSet('bookedTicketDetails', ticketData);
+        localStorage.setItem('bookingDetails', JSON.stringify(this.commonStorage.localGet('bookedTicketDetails')));
+      } else {
+        localStorage.setItem('bookingDetails', JSON.stringify(ticketData));
+      }
+    } catch (error) {
+      console.error("Unable to store booking details after Razorpay checkout:", error);
+    }
+    let navigationExtras = {
+      queryParams: this.isReturn ? {
+        new_booking: 'true',
+        is_roundTrip: true
+      } : {
+        new_booking: 'true',
+        hideLocateTrackBus: false
+      }
+    };
+    this.navigationExtras = navigationExtras;
+    this.paymentFailed = false;
+    this.viewTicket = false;
+    this.navCtrl.navigateRoot('booking-details', this.navigationExtras);
   }
   // old code
   // payWithRazorpay(ticketData:any) {
@@ -17202,7 +17233,7 @@ class PaymentDetailsPage {
     }
   }
   getFare() {
-    var _this$reservationData3, _this$reservationData4, _this$reservationData5, _this$commonStorage$l2;
+    var _this$reservationData5, _this$reservationData6, _this$reservationData7, _this$commonStorage$l2;
     if (this.inProgress || this.sbClearingOffer) return;
     // this.inProgress = true;
     let pathForBooking = "res_id=" + this.reservationId;
@@ -17230,8 +17261,8 @@ class PaymentDetailsPage {
     }
     pathForBooking += "&origin=" + this.origin.id;
     pathForBooking += "&destination=" + this.destination.id;
-    pathForBooking += "&boarding_at=" + ((_this$reservationData3 = this.reservationData) === null || _this$reservationData3 === void 0 ? void 0 : _this$reservationData3.boardingStage.id);
-    pathForBooking += "&drop_off=" + ((_this$reservationData4 = this.reservationData) !== null && _this$reservationData4 !== void 0 && _this$reservationData4.droppingStage ? (_this$reservationData5 = this.reservationData) === null || _this$reservationData5 === void 0 ? void 0 : _this$reservationData5.droppingStage.id : '');
+    pathForBooking += "&boarding_at=" + ((_this$reservationData5 = this.reservationData) === null || _this$reservationData5 === void 0 ? void 0 : _this$reservationData5.boardingStage.id);
+    pathForBooking += "&drop_off=" + ((_this$reservationData6 = this.reservationData) !== null && _this$reservationData6 !== void 0 && _this$reservationData6.droppingStage ? (_this$reservationData7 = this.reservationData) === null || _this$reservationData7 === void 0 ? void 0 : _this$reservationData7.droppingStage.id : '');
     pathForBooking += "&no_of_seats=" + this.onwardSeatDetails.length;
     if (this.paymentType) {
       pathForBooking += "&referral_code=&pay_gay_type=" + this.paymentType;
