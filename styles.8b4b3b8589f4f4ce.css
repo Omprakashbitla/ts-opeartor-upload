@@ -5993,6 +5993,11 @@ html{font-family:var(--ion-font-family)}@supports(-webkit-touch-callout: none){h
   padding: 0 14px;
   touch-action: manipulation;
 }
+[data-theme=seabirdThemeNew] .sb-cc-modes .sb-chip--selected {
+  background: var(--sb-color-navy);
+  border-color: var(--sb-color-navy);
+  color: var(--sb-on-brand);
+}
 [data-theme=seabirdThemeNew] .sb-cc-refund-note {
   display: flex;
   align-items: center;
