@@ -946,6 +946,7 @@ html{font-family:var(--ion-font-family)}@supports(-webkit-touch-callout: none){h
   border-radius: 20px;
   background: var(--sb-surface-alt);
   cursor: pointer;
+  touch-action: manipulation;
 }
 [data-theme=seabirdThemeNew] .sb-icon-btn img {
   width: 20px;
@@ -3094,13 +3095,6 @@ html{font-family:var(--ion-font-family)}@supports(-webkit-touch-callout: none){h
   font-size: 14px;
   line-height: 17px;
   color: var(--sb-text);
-}
-[data-theme=seabirdThemeNew] .sb-pax-tile__title .optional-txt {
-  margin-left: 4px;
-  font-weight: 400;
-  font-size: 12px;
-  color: var(--sb-text-muted);
-  white-space: nowrap;
 }
 [data-theme=seabirdThemeNew] .sb-pax-tile__sub {
   font-weight: 400;
@@ -5896,6 +5890,7 @@ html{font-family:var(--ion-font-family)}@supports(-webkit-touch-callout: none){h
   text-align: left;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 [data-theme=seabirdThemeNew] .sb-cc-trav__btn:disabled {
   cursor: default;
@@ -5996,6 +5991,7 @@ html{font-family:var(--ion-font-family)}@supports(-webkit-touch-callout: none){h
   font-family: var(--sb-font);
   cursor: pointer;
   padding: 0 14px;
+  touch-action: manipulation;
 }
 [data-theme=seabirdThemeNew] .sb-cc-refund-note {
   display: flex;
@@ -6032,6 +6028,7 @@ html{font-family:var(--ion-font-family)}@supports(-webkit-touch-callout: none){h
   font-size: 16px;
   line-height: 20px;
   cursor: pointer;
+  touch-action: manipulation;
 }
 [data-theme=seabirdThemeNew] .sb-cc-btn:disabled {
   opacity: 0.45;

@@ -15876,6 +15876,20 @@ class PaymentDetailsPage {
             });
             //on url load stop
             browser.on('loadstop').subscribe(function (event) {
+              browser.executeScript({
+                code: "var key = 'hidden'; var keyval = 'yes'; localStorage.setItem('hidden',''); var button = document.createElement('Button'); button.innerHTML = 'Hide Map'; button.style = 'top:0;right:0;position:fixed;'; document.body.appendChild(button); button.setAttribute('onclick','localStorage.setItem(key,keyval);');"
+              });
+              var loop = setInterval(function () {
+                browser.executeScript({
+                  code: "localStorage.getItem( 'hidden' )"
+                }), function (values) {
+                  var hidden = values[0];
+                  if (hidden === 'yes') {
+                    clearInterval(loop);
+                    browser.hide();
+                  }
+                };
+              });
               prevUrl = event.url;
               if (self.platform.is('android')) browser.insertCSS({
                 code: "input{-webkit-user-select: none !important;}input[type=submit],input[type=button]{-webkit-user-select: auto !important;}"
@@ -16469,25 +16483,8 @@ class PaymentDetailsPage {
         }
       };
       console.log("options", options);
-      let success;
       try {
-        success = yield capacitor_razorpay__WEBPACK_IMPORTED_MODULE_9__.Checkout.open(options);
-      } catch (error) {
-        console.error("Razorpay Payment Failed:", error);
-        if (_this0.metaData.msiteFolder == 'ourbustheme') {
-          _this0.paymentFailedLoader();
-        } else {
-          _this0.firebaseAnalyticsService.logCustomEvent('razorpay_payment_failed', {
-            page: 'Payment Details Page'
-          });
-          _this0.paymentFailed = true;
-        }
-        _this0.viewTicket = false;
-        _this0.apiFactory.paymentFailureCall(ticketData.pnr_number, ticketData.order_id).subscribe(result => {}, err => {});
-        return;
-      }
-      try {
-        var _successData;
+        const success = yield capacitor_razorpay__WEBPACK_IMPORTED_MODULE_9__.Checkout.open(options);
         console.log("Razorpay Success Response:", success);
         let successData;
         if (typeof success.response === 'string') {
@@ -16495,11 +16492,9 @@ class PaymentDetailsPage {
         } else {
           successData = success.response;
         }
-        const razorpayPaymentId = (_successData = successData) === null || _successData === void 0 ? void 0 : _successData.razorpay_payment_id;
+        const razorpayPaymentId = successData.razorpay_payment_id;
         if (!razorpayPaymentId) {
-          console.error("Razorpay checkout resolved without razorpay_payment_id. Not calling conpay success/failure API.", success);
-          _this0.openTicketWithoutPaymentConfirmation(ticketData);
-          return;
+          throw new Error("Payment ID not received from Razorpay.");
         }
         _this0.firebaseAnalyticsService.logCustomEvent('razorpay_payment_success', {
           page: 'Payment Details Page'
@@ -16564,38 +16559,19 @@ class PaymentDetailsPage {
           }
         }
       } catch (error) {
-        console.error("Error after Razorpay checkout resolved. Payment is not reported as failed:", error);
-        if (!_this0.viewTicket) {
-          _this0.openTicketWithoutPaymentConfirmation(ticketData);
+        console.error("Razorpay Payment Failed:", error);
+        if (_this0.metaData.msiteFolder == 'ourbustheme') {
+          _this0.paymentFailedLoader();
+        } else {
+          _this0.firebaseAnalyticsService.logCustomEvent('razorpay_payment_failed', {
+            page: 'Payment Details Page'
+          });
+          _this0.paymentFailed = true;
         }
+        _this0.viewTicket = false;
+        _this0.apiFactory.paymentFailureCall(ticketData.pnr_number, ticketData.order_id).subscribe(result => {}, err => {});
       }
     })();
-  }
-  openTicketWithoutPaymentConfirmation(ticketData) {
-    try {
-      if (this.isReturn) {
-        this.clearReturnJourney();
-        this.commonStorage.localSet('bookedTicketDetails', ticketData);
-        localStorage.setItem('bookingDetails', JSON.stringify(this.commonStorage.localGet('bookedTicketDetails')));
-      } else {
-        localStorage.setItem('bookingDetails', JSON.stringify(ticketData));
-      }
-    } catch (error) {
-      console.error("Unable to store booking details after Razorpay checkout:", error);
-    }
-    let navigationExtras = {
-      queryParams: this.isReturn ? {
-        new_booking: 'true',
-        is_roundTrip: true
-      } : {
-        new_booking: 'true',
-        hideLocateTrackBus: false
-      }
-    };
-    this.navigationExtras = navigationExtras;
-    this.paymentFailed = false;
-    this.viewTicket = false;
-    this.navCtrl.navigateRoot('booking-details', this.navigationExtras);
   }
   // old code
   // payWithRazorpay(ticketData:any) {

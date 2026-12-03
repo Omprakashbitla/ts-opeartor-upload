@@ -3314,12 +3314,11 @@ class PhoneConfirmBookingPage {
   payWithRazorpay(ticketData) {
     var _this2 = this;
     return (0,_Users_omprakash_Documents_officeWorkspace_ts_operator_ionic4_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
-      let options;
       try {
         var _this2$metaData, _this2$metaData2;
         const halfKey = _this2.emcription((_this2$metaData = _this2.metaData) === null || _this2$metaData === void 0 ? void 0 : _this2$metaData.serverDate, (_this2$metaData2 = _this2.metaData) === null || _this2$metaData2 === void 0 ? void 0 : _this2$metaData2.subdomain);
         let merchantKey = atob(ticketData.merchant_id).replace(halfKey, '');
-        options = {
+        const options = {
           description: 'Credits towards consultation',
           image: 'https://i.imgur.com/3g7nmJC.png',
           order_id: ticketData.order_id,
@@ -3335,54 +3334,11 @@ class PhoneConfirmBookingPage {
             color: '#3399cc'
           }
         };
-      } catch (error) {
-        console.error('Razorpay checkout initialization failed:', error);
-        _this2.util.showToast('Unable to initiate payment');
-        return;
-      }
-      let result;
-      try {
-        result = yield capacitor_razorpay__WEBPACK_IMPORTED_MODULE_3__.Checkout.open(options);
-      } catch (error) {
-        console.error('Razorpay checkout failed:', error);
-        _this2.commonStorage.localSet('bookedTicketDetails', ticketData);
-        localStorage.setItem('bookingDetails', JSON.stringify(_this2.commonStorage.localGet('bookedTicketDetails')));
-        let navigationExtras = {
-          queryParams: {
-            new_booking: 'true',
-            hideLocateTrackBus: true
-          }
-        };
-        _this2.navigationExtras = navigationExtras;
-        _this2.loader.showLoadingDefault();
-        _this2.apiFactory.paymentFailureCall(ticketData.pnr_number, ticketData.order_id).subscribe(() => {
-          setTimeout(() => {
-            _this2.loader.hideLoadingDefault();
-            if (!_this2.isRoundTrip) {
-              _this2.navCtrl.navigateRoot('booking-details', _this2.navigationExtras);
-            } else {
-              _this2.showConfirmReturn = true;
-            }
-          }, 500);
-        }, err => {
-          setTimeout(() => {
-            _this2.loader.hideLoadingDefault();
-            if (!_this2.isRoundTrip) {
-              _this2.navCtrl.navigateRoot('booking-details', _this2.navigationExtras);
-            } else {
-              _this2.showConfirmReturn = true;
-            }
-          }, 500);
-        });
-        return;
-      }
-      try {
+        const result = yield capacitor_razorpay__WEBPACK_IMPORTED_MODULE_3__.Checkout.open(options);
         const response = typeof result.response === 'string' ? JSON.parse(result.response) : result.response;
         const paymentId = response === null || response === void 0 ? void 0 : response.razorpay_payment_id;
         if (!paymentId) {
-          console.error('Razorpay checkout resolved without razorpay_payment_id. Not calling conpay success/failure API.', result);
-          _this2.openTicketWithoutPaymentConfirmation(ticketData);
-          return;
+          throw new Error('Payment ID missing');
         }
         _this2.util.showToast('TICKET CONFIRMED SUCCESSFULLY');
         _this2.commonStorage.localSet('bookedTicketDetails', ticketData);
@@ -3415,27 +3371,38 @@ class PhoneConfirmBookingPage {
           }, 500);
         });
       } catch (error) {
-        console.error('Error after Razorpay checkout resolved. Payment is not reported as failed:', error);
-        _this2.loader.hideLoadingDefault();
-        _this2.openTicketWithoutPaymentConfirmation(ticketData);
+        _this2.commonStorage.localSet('bookedTicketDetails', ticketData);
+        localStorage.setItem('bookingDetails', JSON.stringify(_this2.commonStorage.localGet('bookedTicketDetails')));
+        let navigationExtras = {
+          queryParams: {
+            new_booking: 'true',
+            hideLocateTrackBus: true
+          }
+        };
+        _this2.navigationExtras = navigationExtras;
+        _this2.navCtrl.navigateRoot('booking-details', _this2.navigationExtras);
+        _this2.loader.showLoadingDefault();
+        _this2.apiFactory.paymentFailureCall(ticketData.pnr_number, ticketData.order_id).subscribe(() => {
+          setTimeout(() => {
+            _this2.loader.hideLoadingDefault();
+            if (!_this2.isRoundTrip) {
+              _this2.navCtrl.navigateRoot('booking-details', _this2.navigationExtras);
+            } else {
+              _this2.showConfirmReturn = true;
+            }
+          }, 500);
+        }, err => {
+          setTimeout(() => {
+            _this2.loader.hideLoadingDefault();
+            if (!_this2.isRoundTrip) {
+              _this2.navCtrl.navigateRoot('booking-details', _this2.navigationExtras);
+            } else {
+              _this2.showConfirmReturn = true;
+            }
+          }, 500);
+        });
       }
     })();
-  }
-  openTicketWithoutPaymentConfirmation(ticketData) {
-    try {
-      this.commonStorage.localSet('bookedTicketDetails', ticketData);
-      localStorage.setItem('bookingDetails', JSON.stringify(ticketData));
-    } catch (error) {
-      console.error('Unable to store booking details after Razorpay checkout:', error);
-    }
-    let navigationExtras = {
-      queryParams: {
-        new_booking: 'true',
-        hideLocateTrackBus: true
-      }
-    };
-    this.navigationExtras = navigationExtras;
-    this.navCtrl.navigateRoot('booking-details', this.navigationExtras);
   }
   viewTicketPage() {
     this.viewTicket = false;

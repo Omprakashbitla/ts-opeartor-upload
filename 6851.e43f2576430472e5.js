@@ -2494,7 +2494,7 @@ function CancelConfirmationTicketPage_ng_container_5_section_19_button_4_Templat
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵlistener"]("click", function CancelConfirmationTicketPage_ng_container_5_section_19_button_4_Template_button_click_0_listener() {
       const o_r41 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrestoreView"](_r40).$implicit;
       const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"](3);
-      return _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵresetView"](ctx_r2.refundType = o_r41.value);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵresetView"](ctx_r2.selectRefundType(o_r41.value));
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
@@ -2911,7 +2911,14 @@ class CancelConfirmationTicketPage {
     this.cancelTicket(this.PassengerDetails);
   }
   navigateBack() {
-    this.navCtrl.back();
+    if (window.history.length > 1) {
+      this.navCtrl.back();
+    } else {
+      window.history.back();
+    }
+  }
+  selectRefundType(value) {
+    this.refundType = value;
   }
   gotoMaps(mapdata) {
     this.loader.showLoadingDefault();
