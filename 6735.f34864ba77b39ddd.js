@@ -4476,17 +4476,16 @@ function BookingDetailsPage_ng_container_3_ng_container_1_ng_template_20_Templat
   if (rf & 2) {
     const t_r71 = ctx.t;
     const label_r70 = ctx.label;
-    const v_r68 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]().ngIf;
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", label_r70);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵattribute"]("aria-label", "Ticket " + t_r71.ticket_number);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](6);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](t_r71.ticket_number);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction2"](29, _c10, t_r71.ticket_status == "Booked" || t_r71.ticket_status == "Confirmed" || (v_r68.st == null ? null : v_r68.st.toLowerCase()) == "partially cancelled", t_r71.ticket_status == "Cancelled"));
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction2"](29, _c10, t_r71.ticket_status == "Booked" || t_r71.ticket_status == "Confirmed", t_r71.ticket_status == "Cancelled"));
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](t_r71.ticket_status == "Booked" || t_r71.ticket_status == "Confirmed" || (v_r68.st == null ? null : v_r68.st.toLowerCase()) == "partially cancelled" ? "CONFIRMED" : _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpipeBind1"](10, 24, t_r71.ticket_status));
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](t_r71.ticket_status == "Booked" || t_r71.ticket_status == "Confirmed" ? "CONFIRMED" : _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpipeBind1"](10, 24, t_r71.ticket_status));
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](5);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](t_r71.dep_time || "\u2014");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);

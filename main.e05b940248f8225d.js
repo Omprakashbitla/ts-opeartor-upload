@@ -15299,14 +15299,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! rxjs/operators */ 96354);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! rxjs/operators */ 62087);
 /* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! rxjs */ 18530);
-/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! rxjs */ 18810);
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/core */ 17705);
-/* harmony import */ var _authentication__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./authentication */ 82491);
-/* harmony import */ var _util_provider__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./util-provider */ 81101);
-/* harmony import */ var _appdata__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./appdata */ 40172);
-/* harmony import */ var _network_service__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./network-service */ 3519);
-/* harmony import */ var _common_storage__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./common-storage */ 96970);
-/* harmony import */ var _plugin_service__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./plugin.service */ 65765);
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! rxjs */ 7673);
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! rxjs */ 18810);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @angular/core */ 17705);
+/* harmony import */ var _authentication__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./authentication */ 82491);
+/* harmony import */ var _util_provider__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./util-provider */ 81101);
+/* harmony import */ var _appdata__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./appdata */ 40172);
+/* harmony import */ var _network_service__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./network-service */ 3519);
+/* harmony import */ var _common_storage__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./common-storage */ 96970);
+/* harmony import */ var _plugin_service__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./plugin.service */ 65765);
 
 var _ApiFactory;
 
@@ -15657,7 +15658,7 @@ class ApiFactory {
       errMsg = `Server-side error: ${error.status} - ${error.statusText || ''}`;
     }
     console.error('Error:', errMsg, error);
-    return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.throwError)(() => {
+    return (0,rxjs__WEBPACK_IMPORTED_MODULE_7__.throwError)(() => {
       var _error$error;
       return {
         status: error.status || 0,
@@ -15675,7 +15676,7 @@ class ApiFactory {
           headers
         }).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.timeout)(30000), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_2__.catchError)(_this.handleError));
       } else {
-        return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.throwError)({
+        return (0,rxjs__WEBPACK_IMPORTED_MODULE_7__.throwError)({
           status: 0,
           message: 'Check your Wi-Fi or mobile data connection and try again.'
         });
@@ -15689,7 +15690,7 @@ class ApiFactory {
       if (status) {
         return _this2.http.post(url, data, config).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.timeout)(30000), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_2__.catchError)(_this2.handleError));
       } else {
-        return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.throwError)({
+        return (0,rxjs__WEBPACK_IMPORTED_MODULE_7__.throwError)({
           status: 0,
           message: 'Check your Wi-Fi or mobile data connection and try again.'
         });
@@ -15703,7 +15704,7 @@ class ApiFactory {
       if (status) {
         return _this3.http.post(url, details).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.timeout)(30000), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_2__.catchError)(_this3.handleError));
       } else {
-        return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.throwError)({
+        return (0,rxjs__WEBPACK_IMPORTED_MODULE_7__.throwError)({
           status: 0,
           message: 'Check your Wi-Fi or mobile data connection and try again.'
         });
@@ -15717,7 +15718,7 @@ class ApiFactory {
       if (status) {
         return _this4.http.get(url).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.timeout)(30000), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_2__.catchError)(_this4.handleError));
       } else {
-        return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.throwError)({
+        return (0,rxjs__WEBPACK_IMPORTED_MODULE_7__.throwError)({
           status: 0,
           message: 'Check your Wi-Fi or mobile data connection and try again.'
         });
@@ -15998,12 +15999,51 @@ class ApiFactory {
   checkMobileRestrictionForBooking(mobile) {
     return this.getUrl(this.prepareApi('/api/validate_blacklisted_mobile_number.json?mobile_number=' + mobile + '&is_customer_app=true'));
   }
+  fare_calendar(origin, destination, year, month) {
+    const token = this.authenticate && this.authenticate.isLoggedIn() ? this.authenticate.token : '';
+    const authQuery = token ? '?auth_token=' + encodeURIComponent(token) : '';
+    return this.getUrl(this.prepareApi("api/fare_calendar/" + origin + '/' + destination + '/' + year + '/' + month + ".json" + authQuery)).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.timeout)(5000), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => Number(res === null || res === void 0 ? void 0 : res.code) === 200 ? {
+      year,
+      month,
+      ...this.parseFareCalendar(res),
+      ok: true
+    } : {
+      year,
+      month,
+      fares: {},
+      lowestFareDates: {},
+      ok: false
+    }), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_2__.catchError)(() => (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.of)({
+      year,
+      month,
+      fares: {},
+      lowestFareDates: {},
+      ok: false
+    })));
+  }
+  parseFareCalendar(res) {
+    const fares = {};
+    const lowestFareDates = {};
+    ((res === null || res === void 0 ? void 0 : res.result) || []).forEach(item => {
+      const fare = Number(item === null || item === void 0 ? void 0 : item.min_fare);
+      if (item !== null && item !== void 0 && item.date && item.min_fare != null && item.min_fare !== '' && isFinite(fare)) {
+        fares[item.date] = fare;
+        if (item.lowest_fare === true) {
+          lowestFareDates[item.date] = true;
+        }
+      }
+    });
+    return {
+      fares,
+      lowestFareDates
+    };
+  }
 }
 _ApiFactory = ApiFactory;
 _ApiFactory.ɵfac = function ApiFactory_Factory(__ngFactoryType__) {
-  return new (__ngFactoryType__ || _ApiFactory)(_angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_angular_common_http__WEBPACK_IMPORTED_MODULE_1__.HttpClient), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_authentication__WEBPACK_IMPORTED_MODULE_8__.AuthenticationService), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_util_provider__WEBPACK_IMPORTED_MODULE_9__.UtilProvider), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_appdata__WEBPACK_IMPORTED_MODULE_10__.AppData), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_network_service__WEBPACK_IMPORTED_MODULE_11__.NetworkService), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_common_storage__WEBPACK_IMPORTED_MODULE_12__.CommonStorage), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_plugin_service__WEBPACK_IMPORTED_MODULE_13__.PluginProvider));
+  return new (__ngFactoryType__ || _ApiFactory)(_angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_angular_common_http__WEBPACK_IMPORTED_MODULE_1__.HttpClient), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_authentication__WEBPACK_IMPORTED_MODULE_9__.AuthenticationService), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_util_provider__WEBPACK_IMPORTED_MODULE_10__.UtilProvider), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_appdata__WEBPACK_IMPORTED_MODULE_11__.AppData), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_network_service__WEBPACK_IMPORTED_MODULE_12__.NetworkService), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_common_storage__WEBPACK_IMPORTED_MODULE_13__.CommonStorage), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_plugin_service__WEBPACK_IMPORTED_MODULE_14__.PluginProvider));
 };
-_ApiFactory.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵdefineInjectable"]({
+_ApiFactory.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵdefineInjectable"]({
   token: _ApiFactory,
   factory: _ApiFactory.ɵfac
 });
@@ -16835,7 +16875,8 @@ class CommonService {
       isPaytmIframeEnabled: (localData === null || localData === void 0 ? void 0 : localData.is_paytm_iframe_enabled) || false,
       allow_default_selection_as_refund_to_original_payment_on_e_ticket: (localData === null || localData === void 0 ? void 0 : localData.allow_default_selection_as_refund_to_original_payment_on_e_ticket) || false,
       isPhonePeV2PayBitlaEnabled: (localData === null || localData === void 0 ? void 0 : localData.is_phonepev2_pay_bitla_enabled) || false,
-      allowSingleDiscountRuleOnB2CBooking: (localData === null || localData === void 0 ? void 0 : localData.allow_single_discount_rule_on_b2c_booking) || false
+      allowSingleDiscountRuleOnB2CBooking: (localData === null || localData === void 0 ? void 0 : localData.allow_single_discount_rule_on_b2c_booking) || false,
+      show_fare_on_calendar: (localData === null || localData === void 0 ? void 0 : localData.show_fare_on_calendar) || false
       // -----------------------------------end---------------------------------------------------------------------
     };
     let metaData = preparedData;
@@ -18994,6 +19035,9 @@ class UtilProvider {
       12: 'December'
     };
     this.countriesUrl = 'https://restcountries.com/v3.1/all?fields=name,cca2,idd,flags';
+  }
+  toFareKey(day, month, year) {
+    return Number(year) + '-' + String(Number(month)).padStart(2, '0') + '-' + String(Number(day)).padStart(2, '0');
   }
   getDayName(day) {
     return this.dayLabels[day];
